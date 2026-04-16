@@ -1,0 +1,24 @@
+Data Quality Report - BPIS Superstore
+Generated : 2026-04-16 14:32
+Source    : data/raw/BPIS_full_features.csv
+Output    : data/clean/orders_clean.parquet
+============================================================
+[PASS] Schema cast: All 39 columns cast successfully
+[PASS] Discount range check [0, 1]: 0 row(s) outside valid range
+[WARN] High discount check (>50%): 856 row(s) above 50% discount - requires review
+[PASS] Missing values: Zero null values across all 39 columns
+[PASS] Missing values: No missing values found across all columns
+[PASS] row_id uniqueness: 0 duplicate row_id value(s)
+[WARN] (order_id, product_id) uniqueness: 16 row(s) share the same (order_id, product_id)
+[PASS] price == sales / quantity: 0 row(s) differ by more than 0.01
+[PASS] margin_pct == profit / sales: 0 row(s) differ by more than 0.01
+[PASS] revenue == sales: 0 row(s) where revenue does not match sales
+[WARN] Loss-making rows flagged: 1,871 rows (18.7%) are loss-making and retained for analysis
+[PASS] Negative ship_lag (data error): 0 row(s) where ship_date is before order_date
+[PASS] Shipping delay > 14 days (SLA check): 0 row(s) exceed the 14-day fulfillment window
+[WARN] Outlier flagging: 2,769 rows flagged as outliers - retained for analysis
+[PASS] Postal code format (5 digits): 0 postal code(s) not 5 digits after formatting
+[PASS] RFM recency validation: Difference within 1 day tolerance
+[PASS] RFM frequency validation: Order counts match exactly
+[PASS] RFM monetary validation: Sales totals match within $1 tolerance
+[WARN] CLTV minimum plausibility: 28 row(s) with CLTV below $10 - review model assumptions

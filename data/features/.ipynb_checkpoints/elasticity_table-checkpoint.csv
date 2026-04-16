@@ -1,0 +1,18 @@
+sub_category,n_no_discount,n_with_discount,avg_qty_no_disc,avg_qty_with_disc,avg_discount_applied,pct_qty_lift,elasticity,avg_margin_no_disc,avg_margin_with_disc,margin_erosion_pp,is_inelastic,discount_policy
+Fasteners,128,89,3.94,4.61,0.2,17.0,-0.85,34.94,22.7,12.24,True,CAP DISCOUNT
+Bookcases,60,168,3.52,3.91,0.2865,11.21,-0.391,19.43,-24.13,43.56,True,CAP DISCOUNT
+Phones,311,578,3.54,3.78,0.2377,6.78,-0.285,26.76,3.94,22.82,True,CAP DISCOUNT
+Binders,337,1186,3.83,3.95,0.4781,3.07,-0.064,47.54,-39.14,86.68,True,CAP DISCOUNT
+Paper,857,513,3.77,3.8,0.2,0.83,-0.042,47.46,34.37,13.09,True,CAP DISCOUNT
+Supplies,117,73,3.42,3.38,0.2,-1.03,0.052,20.64,-3.92,24.56,True,CAP DISCOUNT
+Appliances,271,195,3.77,3.63,0.3979,-3.63,0.091,29.47,-78.44,107.91,True,CAP DISCOUNT
+Furnishings,571,386,3.79,3.63,0.343,-4.25,0.124,32.62,-14.27,46.89,True,CAP DISCOUNT
+Envelopes,152,102,3.61,3.51,0.2,-2.65,0.132,47.46,34.64,12.82,True,CAP DISCOUNT
+Accessories,471,304,3.9,3.75,0.2,-3.66,0.183,28.91,10.84,18.06,True,CAP DISCOUNT
+Art,498,298,3.82,3.68,0.2,-3.8,0.19,31.41,14.73,16.68,True,CAP DISCOUNT
+Chairs,133,484,4.06,3.75,0.2169,-7.59,0.35,22.98,-0.72,23.7,True,CAP DISCOUNT
+Tables,72,247,4.31,3.77,0.3374,-12.46,0.369,19.39,-24.73,44.12,True,CAP DISCOUNT
+Labels,239,125,3.95,3.64,0.2,-7.94,0.397,47.51,34.27,13.24,True,CAP DISCOUNT
+Storage,530,316,3.86,3.53,0.2,-8.59,0.43,17.15,-4.91,22.05,True,CAP DISCOUNT
+Copiers,22,46,3.73,3.3,0.2391,-11.35,0.475,43.36,26.15,17.21,True,CAP DISCOUNT
+Machines,29,86,4.76,3.51,0.4093,-26.2,0.64,41.48,-23.62,65.1,True,CAP DISCOUNT

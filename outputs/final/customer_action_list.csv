@@ -1,0 +1,794 @@
+customer_id,customer_name,segment,rfm_segment,priority_tier,churn_risk_score,cltv_pred,recency_days,total_revenue,total_orders,recommended_action
+NB-18580,Nicole Brennan,Corporate,Lost,Tier 3 — High churn risk,0.9999772136158562,33.01026859077887,1165,273.87199999999996,2,Win-back email offer
+RE-19405,Ricardo Emerson,Consumer,Lost,Tier 3 — High churn risk,0.9999749731848826,6.001209076655505,1097,48.36,1,Win-back email offer
+CM-12715,Craig Molinari,Corporate,Lost,Tier 3 — High churn risk,0.9999472200067036,479.7503671324444,1035,3984.4524,4,Win-back email offer
+VT-21700,Valerie Takahito,Home Office,Lost,Tier 3 — High churn risk,0.9999394929657685,209.44012502015508,1000,1736.596,2,Win-back email offer
+PC-19000,Pauline Chand,Home Office,Lost,Tier 3 — High churn risk,0.9998390335312951,128.23521226319718,882,1061.488,2,Win-back email offer
+LS-17230,Lycoris Saunders,Consumer,Lost,Tier 3 — High churn risk,0.999755736085954,44.83870331516412,777,368.88000000000005,3,Win-back email offer
+AG-10525,Andy Gerbode,Corporate,Lost,Tier 3 — High churn risk,0.9997555779617591,174.65014537034324,845,1455.038,4,Win-back email offer
+GP-14740,Guy Phonely,Corporate,Lost,Tier 3 — High churn risk,0.9996153198000526,29.006709409134466,765,236.53,2,Win-back email offer
+KW-16570,Kelly Williams,Consumer,Lost,Tier 3 — High churn risk,0.9995773938629249,54.02863936501005,771,449.096,4,Win-back email offer
+CC-12685,Craig Carroll,Consumer,Lost,Tier 3 — High churn risk,0.9995265620975218,344.6429269163789,799,2854.1150000000002,4,Win-back email offer
+DP-13165,David Philippe,Consumer,Lost,Tier 3 — High churn risk,0.9994781923669697,128.62006184861593,812,1058.616,2,Win-back email offer
+PF-19120,Peter Fuller,Consumer,Lost,Tier 3 — High churn risk,0.9994014819059668,1090.5240805632657,835,9062.864,4,Priority win-back call
+SC-20020,Sam Craven,Consumer,Potential,Tier 3 — High churn risk,0.9993146292652553,402.6774081870667,781,3362.9636,5,Win-back email offer
+DH-13675,Duane Huffman,Home Office,Lost,Tier 3 — High churn risk,0.9991701855496848,124.4771431750431,776,1043.096,4,Win-back email offer
+HD-14785,Harold Dahlen,Home Office,Lost,Tier 3 — High churn risk,0.9986264156453192,29.5051861307616,769,251.36,3,Win-back email offer
+MP-17470,Mark Packer,Home Office,At Risk,Tier 3 — High churn risk,0.9984494815224957,382.93718934501817,719,3206.132,7,Win-back email offer
+DE-13255,Deanra Eno,Home Office,Potential,Tier 3 — High churn risk,0.9982861471385845,307.0131528161839,719,2550.874,5,Win-back email offer
+JB-15925,Joni Blumstein,Consumer,Lost,Tier 3 — High churn risk,0.998239867433996,109.07130801845672,737,900.552,3,Win-back email offer
+JG-15115,Jack Garza,Consumer,Lost,Tier 3 — High churn risk,0.9980237464583338,284.68686473703656,758,2358.676,3,Win-back email offer
+CM-11935,Carlos Meador,Consumer,Lost,Tier 3 — High churn risk,0.9977410005569017,71.39340166613643,708,565.392,2,Win-back email offer
+JJ-15760,Joel Jenkins,Home Office,Lost,Tier 3 — High churn risk,0.996939815330964,23.439871364944956,753,195.0,2,Win-back email offer
+RB-19645,Robert Barroso,Corporate,Potential,Tier 3 — High churn risk,0.9961637159406127,26.052611640373456,648,221.084,5,Win-back email offer
+CH-12070,Cathy Hwang,Home Office,Lost,Tier 3 — High churn risk,0.9959873247444734,184.27016353197052,691,1537.236,3,Win-back email offer
+DJ-13420,Denny Joy,Corporate,Lost,Tier 3 — High churn risk,0.9958270929611346,242.8187144374057,637,2012.52,4,Win-back email offer
+SH-20635,Stefanie Holloman,Corporate,Lost,Tier 3 — High churn risk,0.9956708014297629,251.1479765835532,765,2096.392,2,Win-back email offer
+PB-19210,Phillip Breyer,Corporate,Lost,Tier 3 — High churn risk,0.9951749851921575,16.36837742202778,688,132.738,2,Win-back email offer
+TB-21280,Toby Braunhardt,Consumer,At Risk,Tier 3 — High churn risk,0.9951352956314067,264.3134847979353,583,2198.45,6,Win-back email offer
+DF-13135,David Flashing,Consumer,Lost,Tier 3 — High churn risk,0.9948741298199711,285.84345643859103,700,2390.534,3,Win-back email offer
+JL-15850,John Lucas,Consumer,Potential,Tier 3 — High churn risk,0.9932500615526171,329.6812213783593,614,2725.256,6,Win-back email offer
+BT-11485,Brad Thomas,Home Office,Lost,Tier 3 — High churn risk,0.992729197927822,49.95632116768412,659,415.19599999999997,2,Win-back email offer
+BT-11440,Bobby Trafton,Consumer,Lost,Tier 3 — High churn risk,0.9913977321122557,71.57347459914665,560,603.876,4,Win-back email offer
+Co-12640,Corey-Lock,Consumer,Potential,Tier 3 — High churn risk,0.9849389092882539,159.31972543631804,549,1300.076,5,Win-back email offer
+TS-21160,Theresa Swint,Corporate,At Risk,Tier 3 — High churn risk,0.9751188165342364,260.60253913116225,504,2163.6240000000003,6,Win-back email offer
+RP-19270,Rachel Payne,Corporate,Lost,Tier 3 — High churn risk,0.9727156212611395,114.15638783394292,496,954.6452,4,Win-back email offer
+VD-21670,Valerie Dominguez,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.9716711396984952,777.6460963665174,581,6442.254,6,Priority win-back call
+SW-20755,Steven Ward,Corporate,Lost,Tier 3 — High churn risk,0.9697814742663718,88.66455319003049,534,758.6959999999999,2,Win-back email offer
+JS-15880,John Stevenson,Consumer,Potential,Tier 3 — High churn risk,0.9695810317659784,466.4371376062047,534,3868.02,5,Win-back email offer
+IM-15055,Ionia McGrath,Consumer,Lost,Tier 3 — High churn risk,0.9684667349862709,345.6027517650467,409,2872.63,3,Win-back email offer
+RH-19600,Rob Haberlin,Consumer,Lost,Tier 3 — High churn risk,0.9641351071777293,249.776860012124,534,2085.7400000000002,3,Win-back email offer
+BS-11665,Brian Stugart,Consumer,Lost,Tier 3 — High churn risk,0.9640562503709011,397.6814083411594,582,3288.1099999999997,3,Win-back email offer
+JJ-15445,Jennifer Jackson,Consumer,Potential,Tier 3 — High churn risk,0.9634151577035547,84.64425504536356,483,709.178,5,Win-back email offer
+PW-19240,Pierre Wener,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.9599619079618549,471.434848998088,464,3922.4150000000004,7,Win-back email offer
+MS-17530,MaryBeth Skach,Consumer,Lost,Tier 3 — High churn risk,0.9596027298183155,58.460255866407735,434,475.65599999999995,4,Win-back email offer
+AR-10570,Anemone Ratner,Consumer,Lost,Tier 3 — High churn risk,0.9563798395558263,11.771790446051677,534,88.15,1,Win-back email offer
+CS-12130,Chad Sievert,Consumer,Lost,Tier 3 — High churn risk,0.9559304844623111,107.2185734624446,489,884.64,4,Win-back email offer
+MG-17695,Maureen Gnade,Consumer,Lost,Tier 3 — High churn risk,0.953636160340217,159.90728861715797,555,1342.282,3,Win-back email offer
+MS-17830,Melanie Seite,Consumer,Lost,Tier 3 — High churn risk,0.9501914664236464,44.71730476955822,452,370.348,4,Win-back email offer
+SM-20905,Susan MacKendrick,Consumer,Lost,Tier 3 — High churn risk,0.9497158725696739,125.3798440642946,606,1043.041,1,Win-back email offer
+DM-13525,Don Miller,Corporate,Lost,Tier 3 — High churn risk,0.9410048562371376,167.5034326251883,481,1376.792,3,Win-back email offer
+SS-20515,Shirley Schmidt,Home Office,Lost,Tier 3 — High churn risk,0.9397866910069926,72.52291539491692,491,613.4,3,Win-back email offer
+ON-18715,Odella Nelson,Corporate,At Risk,Tier 3 — High churn risk,0.9361356110211556,187.53986268582733,410,1567.52,9,Win-back email offer
+CM-12445,Chuck Magee,Consumer,Lost,Tier 3 — High churn risk,0.933787053849077,35.00179164757124,436,287.99,3,Win-back email offer
+CR-12625,Corey Roper,Home Office,Lost,Tier 3 — High churn risk,0.9307937165049516,57.864585535873466,470,475.9,3,Win-back email offer
+JD-15895,Jonathan Doherty,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.9270941838787634,916.4850169978096,394,7610.8640000000005,11,Priority win-back call
+KC-16255,Karen Carlisle,Corporate,Potential,Tier 3 — High churn risk,0.9264736441322916,260.2223308881455,407,2120.954,6,Win-back email offer
+EH-13990,Erica Hackney,Consumer,Potential,Tier 3 — High churn risk,0.9243004735714526,101.53913690993748,405,825.9499999999999,6,Win-back email offer
+NF-18475,Neil Französisch,Home Office,Lost,Tier 3 — High churn risk,0.9226566719464613,45.33740539374554,525,377.16200000000003,4,Win-back email offer
+MF-17665,Maureen Fritzler,Corporate,Potential,Tier 3 — High churn risk,0.9207061114621075,112.64280512318344,421,937.039,5,Win-back email offer
+AH-10690,Anna Häberlin,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.9184727288096928,948.495926315152,410,7888.294,12,Priority win-back call
+BS-11365,Bill Shonely,Corporate,Potential,Tier 3 — High churn risk,0.9166926085778544,1263.5509589475182,558,10501.653,5,Priority win-back call
+SS-20590,Sonia Sunley,Consumer,At Risk,Tier 3 — High churn risk,0.9133651182122454,48.95477479760298,432,418.49,6,Win-back email offer
+JR-15670,Jim Radford,Consumer,Lost,Tier 3 — High churn risk,0.9054139642044347,139.36683965555628,593,1156.658,2,Win-back email offer
+MS-17710,Maurice Satty,Consumer,At Risk,Tier 3 — High churn risk,0.9041661830641096,193.58287394357325,413,1613.402,6,Win-back email offer
+RF-19345,Randy Ferguson,Corporate,At Risk,Tier 3 — High churn risk,0.9009285049382257,399.1798184905574,390,3309.15,8,Win-back email offer
+NP-18685,Nora Pelletier,Home Office,At Risk,Tier 3 — High churn risk,0.8999278804602379,147.40705411365985,406,1228.698,6,Win-back email offer
+SP-20650,Stephanie Phelps,Corporate,At Risk,Tier 3 — High churn risk,0.899774049556877,224.87379993626524,386,1872.4360000000001,9,Win-back email offer
+CC-12100,Chad Cunningham,Home Office,Potential,Tier 3 — High churn risk,0.893084126821485,211.195947629326,457,1770.945,6,Win-back email offer
+LD-17005,Lisa DeCherney,Consumer,Lost,Tier 3 — High churn risk,0.8921677105971474,230.7694950752837,414,1961.934,4,Win-back email offer
+AB-10015,Aaron Bergman,Consumer,Lost,Tier 3 — High churn risk,0.8859201702654633,108.4510377283932,415,886.156,3,Win-back email offer
+AF-10885,Art Foster,Consumer,Lost,Tier 3 — High churn risk,0.8822652968574025,101.7743853381967,415,861.565,4,Win-back email offer
+LH-17155,Logan Haushalter,Consumer,At Risk,Tier 3 — High churn risk,0.8801801414179132,209.2811979094124,385,1739.689,9,Win-back email offer
+MH-17440,Mark Haberlin,Corporate,Lost,Tier 3 — High churn risk,0.8760259275860803,49.10299850540886,376,400.016,4,Win-back email offer
+PM-18940,Paul MacIntyre,Consumer,Lost,Tier 3 — High churn risk,0.8723286609480871,168.55792303481908,386,1405.402,3,Win-back email offer
+RH-19510,Rick Huthwaite,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.8616486040989149,841.0214849774603,467,6979.18,6,Priority win-back call
+KT-16465,Kean Takahito,Consumer,At Risk,Tier 3 — High churn risk,0.8602315165523541,367.4272510403235,391,3057.1,7,Win-back email offer
+JS-15940,Joni Sundaresam,Home Office,Potential,Tier 3 — High churn risk,0.8584925177979549,57.81617037627856,463,469.169,5,Win-back email offer
+SM-20005,Sally Matthias,Consumer,Lost,Tier 3 — High churn risk,0.8578283994373846,29.068604672098225,421,244.49399999999997,4,Win-back email offer
+PK-18910,Paul Knutson,Home Office,Lost,Tier 3 — High churn risk,0.8544410692796174,174.0928928949194,483,1441.152,2,Win-back email offer
+MC-17425,Mark Cousins,Corporate,Potential,Tier 3 — High churn risk,0.8539019926100176,530.2247859399948,399,4432.138,5,Priority win-back call
+LD-16855,Lela Donovan,Corporate,Lost,Tier 3 — High churn risk,0.8525050793178427,2.989440555325631,552,5.304,1,Win-back email offer
+KD-16270,Karen Daniels,Consumer,Potential,Tier 3 — High churn risk,0.8517277542764573,996.1184371215948,484,8282.358,5,Priority win-back call
+CD-12790,Cynthia Delaney,Home Office,Potential,Tier 3 — High churn risk,0.8467172721997375,224.51661414875613,399,1860.732,5,Win-back email offer
+CS-12490,Cindy Schnelling,Corporate,Lost,Tier 3 — High churn risk,0.8340615761486806,129.0688369694018,424,1077.2285,4,Win-back email offer
+RC-19825,Roy Collins,Consumer,At Risk,Tier 3 — High churn risk,0.8307941726536541,114.26712652369378,369,966.409,6,Win-back email offer
+CM-12235,Chris McAfee,Consumer,Potential,Tier 3 — High churn risk,0.8249406051507989,280.3446225005358,385,2305.712,5,Win-back email offer
+MC-18130,Mike Caudle,Corporate,Potential,Tier 3 — High churn risk,0.8231318716112667,192.2995648422388,369,1581.9979999999998,5,Win-back email offer
+JW-16075,Julia West,Consumer,Lost,Tier 3 — High churn risk,0.811826110348042,171.30814631313712,461,1428.731,4,Win-back email offer
+LM-17065,Liz MacKendrick,Consumer,Potential,Tier 3 — High churn risk,0.811480125416652,160.224808955657,391,1346.774,5,Win-back email offer
+IM-15070,Irene Maddox,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.8083916033937141,593.4485684973112,390,4930.474,7,Priority win-back call
+ER-13855,Elpida Rittenbach,Corporate,Lost,Tier 3 — High churn risk,0.8049690932767058,149.92328708544673,421,1245.788,3,Win-back email offer
+BV-11245,Benjamin Venier,Corporate,Potential,Tier 3 — High churn risk,0.799608681528754,183.27599539528427,334,1523.2730000000001,5,Win-back email offer
+TT-21265,Tim Taslimi,Corporate,Lost,Tier 3 — High churn risk,0.7843783407350856,53.18745271534584,406,439.5,3,Win-back email offer
+SV-20785,Stewart Visinsky,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.7673753135538417,495.6622424076111,320,4105.305,9,Win-back email offer
+JH-16180,Justin Hirsh,Consumer,Lost,Tier 3 — High churn risk,0.76552899009891,271.1574553609572,404,2256.3940000000002,4,Win-back email offer
+DP-13390,Dennis Pardue,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.7587231565467881,659.4352145506283,358,5480.723999999999,9,Priority win-back call
+RM-19375,Raymond Messe,Consumer,At Risk,Tier 3 — High churn risk,0.7523264635470822,174.61237063116096,345,1453.474,6,Win-back email offer
+TB-21250,Tim Brockman,Consumer,At Risk,Tier 4 — Monitor,0.726655513138958,192.4970115898036,349,1602.376,7,Tech accessory upsell
+RH-19555,Ritsa Hightower,Consumer,Lost,Tier 4 — Monitor,0.7237817946052146,88.63202426584395,519,740.382,2,Re-engagement discount (≤15%)
+LC-16960,Lindsay Castell,Home Office,Lost,Tier 4 — Monitor,0.7126145178433219,390.4506722822966,436,3246.626,4,Re-engagement discount (≤15%)
+TP-21565,Tracy Poddar,Corporate,Lost,Tier 4 — Monitor,0.7125074051723295,230.09439389440067,350,1936.6399999999999,4,Re-engagement discount (≤15%)
+AO-10810,Anthony O'Donnell,Corporate,Lost,Tier 4 — Monitor,0.7044824422251919,20.036365312886318,501,161.28,1,Re-engagement discount (≤15%)
+FW-14395,Fred Wasserman,Corporate,Lost,Tier 4 — Monitor,0.6994721412859832,9.876060768132657,362,79.75,3,Tech accessory upsell
+KB-16315,Karl Braun,Consumer,At Risk,Tier 4 — Monitor,0.699131718656165,187.54484568366377,296,1569.464,9,Tech accessory upsell
+DA-13450,Dianna Arnett,Home Office,Lost,Tier 4 — Monitor,0.6838192045725492,18.575410907228814,352,156.76,4,Re-engagement discount (≤15%)
+BT-11395,Bill Tyler,Corporate,Potential,Tier 4 — Monitor,0.6810668056783555,264.06828305353366,302,2186.6130000000003,6,Re-engagement discount (≤15%)
+RE-19450,Richard Eichhorn,Consumer,Potential,Tier 4 — Monitor,0.6800474936275727,108.79408451930068,302,876.696,5,Re-engagement discount (≤15%)
+CA-12055,Cathy Armstrong,Home Office,Potential,Tier 4 — Monitor,0.6272131547480367,201.5378563035555,401,1679.7240000000002,5,Re-engagement discount (≤15%)
+CG-12520,Claire Gute,Consumer,Lost,Tier 4 — Monitor,0.6227199513980939,138.894303188655,338,1148.7800000000002,3,Re-engagement discount (≤15%)
+TG-21310,Toby Gnade,Consumer,Potential,Tier 4 — Monitor,0.6191619520177291,367.4243708296589,337,3058.372,5,Re-engagement discount (≤15%)
+TH-21100,Thea Hendricks,Consumer,Potential,Tier 4 — Monitor,0.601138254677985,291.9440296005053,344,2422.824,5,Tech accessory upsell
+KB-16585,Ken Black,Corporate,At Risk,Tier 4 — Monitor,0.6003295117649518,330.2963119883228,230,2744.742,12,Re-engagement discount (≤15%)
+JD-16060,Julia Dunbar,Consumer,Lost,Tier 4 — Monitor,0.5969801438346497,84.69096122794889,300,695.442,3,Re-engagement discount (≤15%)
+BD-11770,Bryan Davis,Consumer,Potential,Tier 4 — Monitor,0.5870722483441345,79.32346783386471,327,658.466,6,Re-engagement discount (≤15%)
+MK-18160,Mike Kennedy,Consumer,Lost,Tier 4 — Monitor,0.5754586903004869,124.14409657847142,240,1031.602,4,Re-engagement discount (≤15%)
+MS-17365,Maribeth Schnelling,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.5697766443896758,895.7204899085226,273,7443.6900000000005,10,Re-engagement discount (≤15%)
+BT-11305,Beth Thompson,Home Office,Potential,Tier 4 — Monitor,0.5624942354502998,309.19722776510537,336,2567.656,5,Re-engagement discount (≤15%)
+TC-20980,Tamara Chand,Corporate,Potential,Tier 4 — Monitor,0.5576366374603067,1925.2193676398836,399,19052.218,5,Tech accessory upsell
+NM-18520,Neoma Murray,Consumer,At Risk,Tier 4 — Monitor,0.5237691952648622,261.12985736838385,244,2161.979,10,Tech accessory upsell
+DH-13075,Dave Hallsten,Corporate,Potential,Tier 4 — Monitor,0.5169463246382374,593.3666939129697,277,4932.872,6,Re-engagement discount (≤15%)
+SC-20095,Sanjit Chand,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.5077355137572841,1740.4330265152032,349,14142.333999999999,9,Re-engagement discount (≤15%)
+AG-10270,Alejandro Grove,Consumer,Potential,Tier 4 — Monitor,0.5049727273209372,310.90077483917395,278,2582.898,5,Re-engagement discount (≤15%)
+AC-10660,Anna Chung,Consumer,Lost,Tier 4 — Monitor,0.5048440322783689,79.37809932520801,282,657.316,5,Tech accessory upsell
+EJ-13720,Ed Jacobs,Consumer,Lost,Tier 4 — Monitor,0.499261242663783,260.3251185282072,302,2162.174,4,Monitor
+TB-21595,Troy Blackwell,Consumer,Potential,Tier 4 — Monitor,0.4892969936972442,169.02492120742227,285,1387.559,5,Monitor
+VG-21805,Vivek Grady,Corporate,Potential,Tier 4 — Monitor,0.47287142935555165,52.98029708477743,286,427.372,5,Monitor
+BE-11455,Brad Eason,Home Office,Potential,Tier 4 — Monitor,0.45233326521501677,208.65351455598773,254,1727.652,6,Monitor
+LL-16840,Lauren Leatherbury,Consumer,Potential,Tier 4 — Monitor,0.44718161477614676,329.5531427279119,249,2741.2039999999997,6,Monitor
+SP-20545,Sibella Parks,Corporate,At Risk,Tier 4 — Monitor,0.4200678586021366,159.78728330158953,327,1306.086,6,Monitor
+CL-12565,Clay Ludtke,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.4136644455538814,1309.4578498032704,284,10880.546,12,Monitor
+BD-11560,Brendan Dodson,Home Office,Lost,Tier 4 — Monitor,0.40714805979464364,38.0486942567175,278,320.54,2,Monitor
+DW-13585,Dorothy Wardle,Corporate,At Risk,Tier 4 — Monitor,0.406563508677618,146.62087558570744,242,1204.854,7,Monitor
+AA-10480,Andrew Allen,Consumer,Lost,Tier 4 — Monitor,0.4050384650944408,219.21074050750997,259,1790.5120000000002,4,Monitor
+KS-16300,Karen Seio,Corporate,Lost,Tier 4 — Monitor,0.40157286522341806,10.741581289872434,295,88.472,3,Monitor
+CS-12175,Charles Sheldon,Corporate,Potential,Tier 4 — Monitor,0.39387896812015283,101.6019179613642,232,844.4580000000001,5,Monitor
+JK-15325,Jason Klamczynski,Corporate,Lost,Tier 4 — Monitor,0.39143738597212446,45.49853336883408,287,383.812,3,Monitor
+DB-13360,Dennis Bolton,Home Office,Potential,Tier 4 — Monitor,0.3907939100843722,129.6113296340846,264,1081.466,5,Monitor
+KD-16615,Ken Dana,Corporate,Potential,Tier 4 — Monitor,0.38751584841509484,271.0668558262897,289,2243.5099999999998,5,Monitor
+EN-13780,Edward Nazzal,Consumer,Lost,Tier 4 — Monitor,0.38632948945328494,263.72598061181,287,2199.366,4,Monitor
+SJ-20500,Shirley Jackson,Consumer,Potential,Tier 4 — Monitor,0.3659017890315502,159.77936891012945,253,1318.776,5,Monitor
+DN-13690,Duane Noonan,Consumer,At Risk,Tier 4 — Monitor,0.33713565101186993,260.23392151817603,217,2139.79,7,Monitor
+SC-20725,Steven Cartwright,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.3261589688205228,630.0042382241322,187,5226.21,11,Monitor
+CV-12295,Christina VanderZanden,Consumer,Potential,Tier 4 — Monitor,0.3195383145991846,340.32802523789616,254,2830.6279999999997,5,Monitor
+RM-19750,Roland Murray,Consumer,Lost,Tier 4 — Monitor,0.3174026824488229,12.013547087039152,299,98.35,1,Monitor
+DB-12970,Darren Budd,Corporate,Potential,Tier 4 — Monitor,0.3148028021878893,341.86163088040286,241,2839.2272,5,Monitor
+FH-14350,Fred Harton,Consumer,Lost,Tier 4 — Monitor,0.2993930698748084,271.79806732000736,212,2271.284,4,Monitor
+PF-19165,Philip Fox,Consumer,At Risk,Tier 4 — Monitor,0.29288103171941965,330.6478921833767,196,2770.0,6,Monitor
+BM-11785,Bryan Mills,Consumer,At Risk,Tier 4 — Monitor,0.28703311207844345,160.09196509085547,218,1338.842,10,Monitor
+BS-11800,Bryan Spruell,Home Office,Lost,Tier 4 — Monitor,0.2844986172628624,112.3864942304064,265,949.4300000000001,2,Monitor
+EH-13945,Eric Hoffmann,Consumer,At Risk,Tier 4 — Monitor,0.27998579526494705,83.13269891911095,217,684.1709999999999,8,Monitor
+SR-20740,Steven Roelle,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.27790767638089214,522.105625905893,196,4345.8859999999995,8,Monitor
+TR-21325,Toby Ritter,Consumer,Potential,Tier 4 — Monitor,0.26900023626020564,79.37829513583829,193,675.9419999999999,5,Monitor
+JG-15805,John Grady,Corporate,Potential,Tier 4 — Monitor,0.2600063922154795,181.2291581592769,223,1507.018,6,Monitor
+PS-19045,Penelope Sewall,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.25849413657286185,820.7846055079981,236,6843.634,7,Monitor
+JF-15295,Jason Fortune-,Consumer,Potential,Tier 4 — Monitor,0.2515423150949203,114.3731946960998,225,955.124,5,Monitor
+NC-18340,Nat Carroll,Consumer,Potential,Tier 4 — Monitor,0.24102667170139358,296.2840933797653,224,2461.404,5,Monitor
+CJ-11875,Carl Jackson,Corporate,Lost,Tier 4 — Monitor,0.24025584291900134,2.4812529958241627,365,16.52,1,Monitor
+BW-11200,Ben Wallace,Consumer,Potential,Tier 4 — Monitor,0.23300350880313336,209.2445827602754,203,1738.406,6,Monitor
+AH-10465,Amy Hunt,Consumer,Potential,Tier 4 — Monitor,0.2316106786255951,302.56709096064486,230,2495.3916,5,Monitor
+BW-11065,Barry Weirich,Consumer,Lost,Tier 4 — Monitor,0.22307626051118692,45.69783211382204,212,385.516,3,Monitor
+NR-18550,Nick Radford,Consumer,Potential,Tier 4 — Monitor,0.2116124200335134,283.829823243688,210,2367.277,5,Monitor
+JE-15475,Jeremy Ellison,Consumer,Potential,Tier 4 — Monitor,0.21043067841277127,169.3442947516311,193,1388.682,6,Monitor
+CB-12535,Claudia Bergmann,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.20903615243824633,510.6654106028338,197,4246.4555,8,Monitor
+HM-14980,Henry MacAllister,Consumer,Lost,Tier 4 — Monitor,0.20674606632764703,87.91847922969407,247,736.276,4,Monitor
+MZ-17515,Mary Zewe,Corporate,At Risk,Tier 4 — Monitor,0.20505686064544795,309.4453215508692,282,2564.906,6,Monitor
+SD-20485,Shirley Daniels,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.20357113896925338,736.5076407457115,200,6121.114,9,Monitor
+NH-18610,Nicole Hansen,Corporate,At Risk,Tier 4 — Monitor,0.20112140182193095,321.50376068616976,189,2673.29,7,Monitor
+MC-17635,Matthew Clasen,Corporate,Lost,Tier 4 — Monitor,0.195475216086988,96.9771668212462,189,795.154,4,Monitor
+BC-11125,Becky Castell,Home Office,At Risk,Tier 4 — Monitor,0.19376782708272342,353.59671683977183,202,2933.676,9,Monitor
+TS-21340,Toby Swindell,Consumer,Potential,Tier 4 — Monitor,0.1924032791625275,115.06873568470854,226,974.7819999999999,5,Monitor
+NC-18625,Noah Childs,Corporate,Potential,Tier 4 — Monitor,0.18755050719459843,220.33706292305257,204,1821.742,5,Monitor
+TS-21655,Trudy Schmidt,Consumer,Potential,Tier 4 — Monitor,0.1875369678792646,402.8965130773178,238,3368.094,5,Monitor
+MA-17995,Michelle Arnett,Home Office,Potential,Tier 4 — Monitor,0.1816707205263138,296.6746679704797,186,2453.284,6,Monitor
+AC-10420,Alyssa Crouse,Corporate,Lost,Tier 4 — Monitor,0.18096352021489984,111.3783204547186,232,925.8,3,Monitor
+AS-10240,Alan Shonely,Consumer,At Risk,Tier 4 — Monitor,0.17137161785212146,69.96005183400364,192,584.6080000000001,7,Monitor
+JO-15550,Jesus Ocampo,Home Office,Potential,Tier 4 — Monitor,0.17047001030736775,129.81062837907254,215,1090.838,5,Monitor
+SB-20170,Sarah Bern,Consumer,Lost,Tier 4 — Monitor,0.16641572506664326,159.46801458948093,201,1348.02,3,Monitor
+DB-13405,Denny Blanton,Consumer,Lost,Tier 4 — Monitor,0.16349915256676287,208.42946614811623,187,1711.692,4,Monitor
+ZD-21925,Zuschuss Donatelli,Consumer,Potential,Tier 4 — Monitor,0.15975128045837522,179.82763522554035,202,1493.944,5,Monitor
+TS-21205,Thomas Seio,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.15802792555572048,645.3480901137707,198,5371.09,7,Monitor
+SC-20260,Scott Cohen,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.15262496044983967,448.3511479573836,187,3729.7929999999997,8,Monitor
+GH-14485,Gene Hale,Corporate,Lost,Tier 4 — Monitor,0.14401257428327283,160.30694874070744,387,1361.2440000000001,2,Monitor
+LW-17125,Liz Willingham,Consumer,Lost,Tier 4 — Monitor,0.1428089057575298,150.52165470099027,205,1259.04,3,Monitor
+TS-21085,Thais Sissman,Consumer,Lost,Tier 4 — Monitor,0.1419702520512578,2.530992630223305,357,4.833,2,Monitor
+MT-18070,Michelle Tran,Home Office,Lost,Tier 4 — Monitor,0.1415049505080882,159.47069156871788,203,1319.4498,4,Monitor
+DW-13480,Dianna Wilson,Home Office,Potential,Tier 4 — Monitor,0.13807706337278286,634.2193913716899,217,5271.628,5,Monitor
+JK-15640,Jim Kriz,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.13054302218539235,572.7869198866642,180,4760.434,9,Monitor
+SG-20470,Sheri Gordon,Consumer,At Risk,Tier 4 — Monitor,0.12177817128813571,227.80634593829015,183,1884.798,8,Monitor
+NS-18640,Noel Staavos,Corporate,At Risk,Tier 4 — Monitor,0.11897692361896782,356.8534874236215,174,2964.823,13,Monitor
+TB-21400,Tom Boeckenhauer,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.11753379714922692,1089.09290951022,202,9133.99,7,Monitor
+BM-11140,Becky Martin,Consumer,Lost,Tier 4 — Monitor,0.11178868355697227,1418.1834402088132,307,11789.63,4,Monitor
+FC-14335,Fred Chung,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.11165051729964344,467.44568150479375,184,3889.366,7,Monitor
+AA-10315,Alex Avila,Consumer,Lost,Tier 4 — Monitor,0.10806076573081955,670.0471204466388,184,5563.56,5,Monitor
+CJ-12010,Caroline Jumper,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.10520252982683886,1343.0863023133395,189,11164.974,8,Monitor
+RD-19585,Rob Dowd,Consumer,At Risk,Tier 4 — Monitor,0.10141395177680815,352.6809004337918,180,2912.8940000000002,10,Monitor
+JH-15820,John Huston,Consumer,Potential,Tier 4 — Monitor,0.09846975332234431,60.69503163012247,174,528.91,6,Monitor
+AM-10705,Anne McFarland,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.09819682244593793,675.7045653027252,162,5664.022,8,Monitor
+TT-21220,Thomas Thornton,Consumer,At Risk,Tier 4 — Monitor,0.0924706500468118,170.6031442860956,183,1427.0439999999999,8,Monitor
+AB-10255,Alejandro Ballentine,Home Office,At Risk,Tier 4 — Monitor,0.09021258555607972,110.26244695720344,166,914.5319999999999,9,Monitor
+SB-20185,Sarah Brown,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.08547667651579743,770.8074642136762,188,6410.996,6,Monitor
+ND-18460,Neil Ducich,Corporate,At Risk,Tier 4 — Monitor,0.08431104902256473,345.92884976196444,183,2893.455,6,Monitor
+EB-13930,Eric Barreto,Consumer,Potential,Tier 4 — Monitor,0.08427923250518304,112.97856934283054,161,944.6000000000001,5,Monitor
+JF-15490,Jeremy Farry,Consumer,At Risk,Tier 4 — Monitor,0.07075614937714853,129.7263639914998,121,1082.918,11,Monitor
+MM-17260,Magdelene Morse,Consumer,Potential,Tier 4 — Monitor,0.06808655004621832,159.11328714180783,168,1314.023,4,Monitor
+MS-17770,Maxwell Schwartz,Consumer,At Risk,Tier 4 — Monitor,0.06579266680230982,380.0189292819027,121,3144.678,9,Monitor
+LH-17020,Lisa Hazard,Consumer,Lost,Tier 4 — Monitor,0.06467206681413591,37.59377024428032,239,318.239,4,Monitor
+LA-16780,Laura Armstrong,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.06430080822600089,1042.5573874461622,154,8673.222,11,Monitor
+TM-21010,Tamara Manning,Consumer,At Risk,Tier 4 — Monitor,0.06044081512612704,356.1336522447952,103,2955.2259999999997,8,Monitor
+EH-14125,Eugene Hildebrand,Home Office,At Risk,Tier 4 — Monitor,0.05688731429669046,368.9893299593243,152,3082.653,10,Monitor
+JC-15775,John Castell,Consumer,At Risk,Tier 4 — Monitor,0.05653080917352486,331.7131578640186,158,2772.055,9,Monitor
+PO-19180,Philisse Overcash,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.05576403215716452,588.3287916337813,160,4893.043,9,Monitor
+EM-14200,Evan Minnotte,Home Office,Potential,Tier 4 — Monitor,0.05439868368341824,44.40343754422504,158,366.822,3,Monitor
+EA-14035,Erin Ashbrook,Corporate,At Risk,Tier 4 — Monitor,0.053886008011758926,342.73052738617827,152,2846.705,13,Monitor
+DP-13000,Darren Powers,Consumer,At Risk,Tier 4 — Monitor,0.05372465294470643,124.3869732500697,126,1050.636,9,Monitor
+KD-16495,Keith Dawkins,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.052634391144327115,982.7391100859564,112,8181.256,12,Monitor
+VM-21835,Vivian Mathis,Consumer,Potential,Tier 4 — Monitor,0.05210112441047489,44.87472935089056,117,380.69,5,Monitor
+AP-10915,Arthur Prichep,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.052010419387888605,400.49063725580527,98,3323.556,10,Monitor
+MG-18205,Mitch Gastineau,Corporate,Lost,Tier 4 — Monitor,0.05003183006669577,2.4935989400607226,264,16.739,1,Monitor
+FM-14380,Fred McMath,Consumer,At Risk,Tier 4 — Monitor,0.049937317164420535,303.72463245816647,145,2523.266,9,Monitor
+DO-13435,Denny Ordway,Consumer,At Risk,Tier 4 — Monitor,0.04905409338152311,158.78565367803273,133,1300.0315,9,Monitor
+DL-12865,Dan Lawera,Consumer,At Risk,Tier 4 — Monitor,0.04766857817917671,180.83864277764727,100,1503.112,8,Monitor
+VG-21790,Vivek Gonzalez,Consumer,At Risk,Tier 4 — Monitor,0.0467914553755054,101.16551687122272,154,846.01,6,Monitor
+TS-21430,Tom Stivers,Corporate,Potential,Tier 4 — Monitor,0.04571746567784097,248.57983621901647,172,2054.14,5,Monitor
+CS-11860,Cari Schnelling,Consumer,Potential,Tier 4 — Monitor,0.045554066192152305,66.7251852061476,162,537.632,6,Monitor
+CP-12340,Christine Phan,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.045271263347647216,710.8755837199147,160,5888.275,8,Monitor
+PJ-19015,Pauline Johnson,Consumer,At Risk,Tier 4 — Monitor,0.04211857463173003,220.01206011459632,134,1824.2340000000002,7,Monitor
+VS-21820,Vivek Sundaresam,Consumer,Lost,Tier 4 — Monitor,0.04089354037045585,128.4862472300681,221,1055.981,4,Monitor
+AZ-10750,Annie Zypern,Consumer,Potential,Tier 4 — Monitor,0.03791661374643589,193.6289694803341,160,1622.0179999999998,6,Monitor
+SW-20455,Shaun Weien,Consumer,At Risk,Tier 4 — Monitor,0.0378648438997566,352.8229435398432,162,2921.544,7,Monitor
+AG-10900,Arthur Gainer,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.03765632204806616,544.6207302054597,96,4510.797,10,Monitor
+TB-21355,Todd Boyes,Corporate,Potential,Tier 4 — Monitor,0.037471682550488446,101.08094256493092,146,834.328,5,Monitor
+SG-20890,Susan Gilcrest,Corporate,Lost,Tier 4 — Monitor,0.03707413653204266,6.106917730103836,226,47.946,3,Monitor
+GA-14515,George Ashbrook,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.03642915596025536,471.1411665918395,149,3919.7760000000003,8,Monitor
+MH-17620,Matt Hagelstein,Corporate,Potential,Tier 4 — Monitor,0.03613931194129848,149.949782872574,155,1252.8,4,Monitor
+GM-14500,Gene McClure,Consumer,At Risk,Tier 4 — Monitor,0.03519985072834196,150.1966520594033,106,1255.682,10,Monitor
+MG-17890,Michael Granlund,Home Office,At Risk,Tier 4 — Monitor,0.034786054285283904,94.5097852715922,99,776.384,9,Monitor
+BP-11155,Becky Pak,Consumer,Potential,Tier 4 — Monitor,0.034295721822304434,202.19169788607877,89,1697.8609999999999,6,Monitor
+MM-18280,Muhammed MacIntyre,Corporate,At Risk,Tier 4 — Monitor,0.03416613670516426,94.21837731125648,85,775.414,9,Monitor
+GM-14680,Greg Matthias,Consumer,Potential,Tier 4 — Monitor,0.03401004290312184,381.4122600851971,152,3163.628,6,Monitor
+BF-10975,Barbara Fisher,Corporate,At Risk,Tier 4 — Monitor,0.03359094764970773,70.49809056849637,91,599.798,7,Monitor
+RR-19525,Rick Reed,Corporate,At Risk,Tier 4 — Monitor,0.03283938461421858,398.85054973790176,170,3302.2619999999997,6,Monitor
+BW-11110,Bart Watters,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.0317188738732757,572.6110693644697,121,4750.358,8,Monitor
+CA-12775,Cynthia Arntzen,Consumer,At Risk,Tier 4 — Monitor,0.031179145058674675,366.1093668409644,120,3041.566,7,Monitor
+AJ-10795,Anthony Johnson,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.031013056969619965,544.094111290788,166,4501.391,7,Monitor
+JP-16135,Julie Prescott,Home Office,At Risk,Tier 4 — Monitor,0.030982018089047183,207.5596113997668,102,1707.71,9,Monitor
+TB-21055,Ted Butterfield,Consumer,Potential,Tier 4 — Monitor,0.030578969184688994,176.0617636648638,119,1467.881,5,Monitor
+CC-12145,Charles Crestani,Consumer,At Risk,Tier 4 — Monitor,0.030469171704231784,296.2020355594919,106,2471.65,7,Monitor
+AG-10390,Allen Goldenen,Consumer,Potential,Tier 4 — Monitor,0.02976598636078931,25.03370517154713,114,200.945,5,Monitor
+CT-11995,Carol Triggs,Consumer,At Risk,Tier 4 — Monitor,0.02958295276052267,390.49127032213374,96,3241.898,8,Monitor
+EH-13765,Edward Hooks,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.029230679930891255,1240.781030187097,135,10310.880000000001,12,Monitor
+TG-21640,Trudy Glocke,Consumer,Potential,Tier 4 — Monitor,0.028344921049718735,248.5659388525117,114,2074.661,4,Monitor
+SS-20875,Sung Shariari,Consumer,Potential,Tier 4 — Monitor,0.02810796741247023,114.88397683481254,120,964.636,5,Monitor
+CL-11890,Carl Ludwig,Consumer,Potential,Tier 4 — Monitor,0.028025327646148845,150.80602417228027,106,1262.0140000000001,4,Monitor
+JO-15280,Jas O'Carroll,Consumer,Potential,Tier 4 — Monitor,0.026804384815299218,231.25445169887325,92,1934.272,6,Monitor
+KT-16480,Kean Thornton,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.02679952170237759,556.732390761327,100,4642.088400000001,10,Monitor
+JC-15340,Jasper Cacioppo,Consumer,Potential,Tier 4 — Monitor,0.026595270020426002,8.658027209666416,114,71.263,4,Monitor
+CK-12760,Cyma Kinney,Corporate,At Risk,Tier 4 — Monitor,0.026532631826014327,191.5739374557447,82,1582.109,9,Monitor
+RC-19960,Ryan Crowe,Consumer,At Risk,Tier 4 — Monitor,0.026302102610898846,108.383401555081,110,885.752,6,Monitor
+RD-19900,Ruben Dartt,Consumer,At Risk,Tier 4 — Monitor,0.026167111657885846,380.5787389318724,114,3133.924,9,Monitor
+JM-15535,Jessica Myrick,Consumer,At Risk,Tier 4 — Monitor,0.02604881322116066,208.638662757569,102,1733.443,7,Monitor
+ST-20530,Shui Tom,Consumer,At Risk,Tier 4 — Monitor,0.026015528819303944,52.9415049943554,125,433.34000000000003,7,Monitor
+SN-20560,Skye Norling,Home Office,At Risk,Tier 4 — Monitor,0.02598771114072937,224.59961487993843,111,1860.418,6,Monitor
+PA-19060,Pete Armstrong,Home Office,At Risk,Tier 4 — Monitor,0.0256532624447658,88.01560515132093,103,729.408,6,Monitor
+RW-19630,Rob Williams,Corporate,At Risk,Tier 4 — Monitor,0.025627898855818877,391.5552926517721,89,3279.746,9,Monitor
+NW-18400,Natalie Webber,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.025398872390510974,871.2847540736524,172,7234.014,7,Monitor
+GZ-14545,George Zrebassa,Corporate,Potential,Tier 4 — Monitor,0.024975184568812675,296.4768993650812,157,2454.6220000000003,4,Monitor
+RK-19300,Ralph Kennedy,Consumer,Potential,Tier 4 — Monitor,0.024920716469455817,175.575632872306,119,1460.192,3,Monitor
+SW-20350,Sean Wendt,Home Office,Potential,Tier 4 — Monitor,0.024897490355758535,123.05533543833548,162,1019.044,3,Monitor
+KN-16705,Kristina Nunn,Home Office,At Risk,Tier 4 — Monitor,0.024753235634452538,271.77777986182485,98,2280.58,8,Monitor
+EB-13870,Emily Burns,Consumer,At Risk,Tier 4 — Monitor,0.024735313969594754,330.5519181757875,100,2767.219,10,Monitor
+HR-14830,Harold Ryan,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.024630870836976588,630.7233075343856,159,5248.787,7,Monitor
+DB-13555,Dorothy Badders,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.02456957271177324,469.284863589053,107,3908.8028,7,Monitor
+PP-18955,Paul Prost,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.02365142316577919,872.2368492834247,97,7252.608,10,Monitor
+RF-19735,Roland Fjeld,Consumer,At Risk,Tier 4 — Monitor,0.023609047189908073,281.7923299850616,89,2341.2960000000003,7,Monitor
+CK-12325,Christine Kargatis,Home Office,Potential,Tier 4 — Monitor,0.023455189424484973,355.31187210567407,120,2945.321,5,Monitor
+TC-21475,Tony Chapman,Home Office,At Risk,Tier 4 — Monitor,0.02316294013254775,150.2627757760735,153,1244.976,9,Monitor
+EM-13810,Eleni McCrary,Corporate,Potential,Tier 4 — Monitor,0.02314162190781514,309.357958272906,132,2567.0099999999998,5,Monitor
+MH-17290,Marc Harrigan,Home Office,At Risk,Tier 4 — Monitor,0.023108451691431987,284.28684543028464,119,2394.025,6,Monitor
+PS-18760,Pamela Stobb,Consumer,At Risk,Tier 4 — Monitor,0.02294569812507537,262.20055989785124,107,2181.479,6,Monitor
+TH-21235,Tiffany House,Corporate,At Risk,Tier 4 — Monitor,0.02262408882017637,123.37206200918467,117,1022.201,8,Monitor
+JF-15355,Jay Fein,Consumer,Potential,Tier 4 — Monitor,0.02243860283233517,230.44706824327037,105,1911.844,6,Monitor
+LB-16795,Laurel Beltran,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.02234415912022539,596.1362946800742,152,4985.676,8,Monitor
+PB-19150,Philip Brown,Consumer,At Risk,Tier 4 — Monitor,0.022293067909766207,175.8253843383488,97,1456.95,8,Monitor
+RL-19615,Rob Lucas,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.022191242049040702,751.7914694193856,121,6234.91,8,Monitor
+MC-17605,Matt Connell,Corporate,At Risk,Tier 4 — Monitor,0.022165454840547976,271.9335925583364,112,2258.192,8,Monitor
+AR-10405,Allen Rosenblatt,Corporate,Potential,Tier 4 — Monitor,0.022111146319914333,270.4058863871216,125,2236.128,5,Monitor
+HK-14890,Heather Kirkland,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.021726532868563898,587.0685912569484,151,4877.784,8,Monitor
+GR-14560,Georgia Rosenberg,Corporate,Lost,Tier 4 — Monitor,0.02143170986900275,151.36536353293653,1135,1284.38,2,Monitor
+DW-13540,Don Weiss,Consumer,Potential,Tier 4 — Monitor,0.021354703057671044,40.90625807219462,98,344.08,5,Monitor
+MC-17275,Marc Crier,Consumer,At Risk,Tier 4 — Monitor,0.02086013082633223,329.4385763405549,76,2725.982,8,Monitor
+NM-18445,Nathan Mautz,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.020806357244291574,777.7828481199163,160,6459.344,7,Monitor
+SP-20860,Sung Pak,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.02071030165483455,513.1712847076997,79,4282.94,10,Monitor
+RW-19540,Rick Wilson,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.020569181230072772,896.4448560079741,120,7397.401,7,Monitor
+JK-16120,Julie Kriz,Home Office,At Risk,Tier 4 — Monitor,0.020519573372831203,353.1347350349232,117,2932.484,10,Monitor
+ED-13885,Emily Ducich,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.020516958124636865,419.0047149094134,135,3484.92,8,Monitor
+BD-11725,Bruce Degenhardt,Consumer,Potential,Tier 4 — Monitor,0.020439266574676342,183.8241686811003,93,1526.5,6,Monitor
+IL-15100,Ivan Liston,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.020378454952386608,608.5644198720242,142,5040.736,7,Monitor
+CP-12085,Cathy Prescott,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.019899221482034633,652.0235964226108,82,5402.254,8,Monitor
+LS-16945,Linda Southworth,Corporate,Potential,Tier 4 — Monitor,0.019767691541580163,342.04998869534603,178,2845.27,6,Monitor
+CM-11815,Candace McMahon,Corporate,Potential,Tier 4 — Monitor,0.019699266516480636,201.7113417966646,131,1673.888,6,Monitor
+BD-11605,Brian Dahlen,Consumer,At Risk,Tier 4 — Monitor,0.01968740213989583,398.8119199845883,97,3288.471,7,Monitor
+MO-17800,Meg O'Connel,Home Office,At Risk,Tier 4 — Monitor,0.01941504827629082,201.9721734353359,104,1687.0269999999998,8,Monitor
+MH-17455,Mark Hamilton,Consumer,At Risk,Tier 4 — Monitor,0.01939682260300498,295.98809775950554,85,2456.1820000000002,8,Monitor
+TB-21520,Tracy Blumstein,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.019244142044561496,571.5774092684377,107,4737.486,9,Monitor
+BM-11575,Brendan Murry,Corporate,Potential,Tier 4 — Monitor,0.019058155382662114,97.301979214176,100,808.162,6,Monitor
+SC-20680,Steve Carroll,Home Office,At Risk,Tier 4 — Monitor,0.019035411068987464,150.87343802547412,126,1254.64,6,Monitor
+AG-10495,Andrew Gjertsen,Corporate,At Risk,Tier 4 — Monitor,0.01901292015596405,283.6478869005388,78,2356.855,8,Monitor
+HJ-14875,Heather Jas,Home Office,Potential,Tier 4 — Monitor,0.019011286952596722,44.07858216935914,126,358.1,5,Monitor
+EB-14170,Evan Bailliet,Consumer,Potential,Tier 4 — Monitor,0.018966520351387465,140.45744836191236,82,1186.326,6,Monitor
+BO-11350,Bill Overfelt,Corporate,Potential,Tier 4 — Monitor,0.01887401603812576,321.9064927843774,137,2682.728,5,Monitor
+AG-10300,Aleksandra Gannaway,Corporate,Potential,Tier 4 — Monitor,0.018589718838194737,44.381708420673405,118,367.548,4,Monitor
+JD-16015,Joy Daniels,Consumer,Potential,Tier 4 — Monitor,0.01814397727538389,44.98220939375668,112,385.43,6,Monitor
+KB-16405,Katrina Bavinger,Home Office,Potential,Tier 4 — Monitor,0.01812981521491596,108.81854671449766,117,908.821,3,Monitor
+NZ-18565,Nick Zandusky,Home Office,At Risk,Tier 4 — Monitor,0.01798872969228002,302.2355888633029,85,2488.31,9,Monitor
+SJ-20125,Sanjit Jacobs,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.01788801495993637,477.0261857111146,95,3949.656,12,Monitor
+LS-17200,Luke Schmidt,Corporate,Potential,Tier 4 — Monitor,0.01773657771214299,122.34193144062554,96,1010.2560000000001,6,Monitor
+PF-19225,Phillip Flathmann,Consumer,Potential,Tier 4 — Monitor,0.017723921460782083,264.4150762392284,114,2206.1279999999997,5,Monitor
+DM-12955,Dario Medina,Corporate,At Risk,Tier 4 — Monitor,0.017624298727768006,159.59179682517694,114,1322.034,7,Monitor
+SW-20245,Scot Wooten,Consumer,At Risk,Tier 4 — Monitor,0.017484721653536674,128.98425683126166,81,1085.078,7,Monitor
+MR-17545,Mathew Reese,Home Office,Potential,Tier 4 — Monitor,0.016979664620514562,78.44307860707896,125,639.178,4,Monitor
+AJ-10945,Ashley Jarboe,Consumer,At Risk,Tier 4 — Monitor,0.01689412406885809,220.26113856003383,85,1839.24,7,Monitor
+EM-14095,Eudokia Martin,Corporate,Potential,Tier 4 — Monitor,0.016879092292644855,123.94379635992831,113,1041.0420000000001,4,Monitor
+AS-10630,Ann Steele,Home Office,At Risk,Tier 4 — Monitor,0.01663262844224157,100.77354411341784,92,833.398,7,Monitor
+EM-13960,Eric Murdock,Consumer,Potential,Tier 4 — Monitor,0.01661084942411327,112.26034584481086,151,933.704,5,Monitor
+MH-17785,Maya Herman,Corporate,At Risk,Tier 4 — Monitor,0.016455816926432325,264.34070707770104,98,2203.7780000000002,7,Monitor
+JA-15970,Joseph Airdo,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.01629199829118482,781.3604722413526,92,6491.026,8,Monitor
+JL-15235,Janet Lee,Consumer,Potential,Tier 4 — Monitor,0.015980524916010565,264.49131372829964,119,2203.7,5,Monitor
+SV-20365,Seth Vernon,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.015830309446124693,1379.5782697661966,101,11470.949999999999,10,Monitor
+MT-17815,Meg Tillman,Consumer,Loyal,Tier 4 — Monitor,0.01581310811100011,345.96495472133347,49,2890.139,6,Monitor
+RW-19690,Robert Waldorf,Consumer,Potential,Tier 4 — Monitor,0.015619433115530577,421.9682675607721,79,3495.646,5,Monitor
+PO-19195,Phillina Ober,Home Office,Potential,Tier 4 — Monitor,0.015212958439480798,128.51658857887404,86,1056.858,5,Monitor
+CL-12700,Craig Leslie,Home Office,Potential,Tier 4 — Monitor,0.015112285499925495,282.5924511061441,105,2353.586,5,Monitor
+NF-18595,Nicole Fjeld,Home Office,At Risk,Tier 4 — Monitor,0.014798690119694632,242.825481414284,114,2031.472,7,Monitor
+DL-13495,Dionis Lloyd,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.014694700820214042,422.1010650021348,76,3539.322,8,Monitor
+JD-15790,John Dryer,Consumer,Potential,Tier 4 — Monitor,0.01463575136155192,260.5718622746281,117,2152.352,5,Monitor
+EH-14185,Evan Henry,Consumer,Potential,Tier 4 — Monitor,0.014598008282734387,111.67477352530318,105,923.884,6,Monitor
+HW-14935,Helen Wasserman,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.01442252467650057,1128.563099521239,117,9300.254,8,Monitor
+BE-11335,Bill Eplett,Home Office,Potential,Tier 4 — Monitor,0.014384493076736208,509.3083352367753,119,4204.676,5,Monitor
+AR-10345,Alex Russell,Corporate,Potential,Tier 4 — Monitor,0.014374706327679595,128.39756441165167,111,1055.694,4,Monitor
+NP-18700,Nora Preis,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.014339671001865097,951.8448034625502,138,7903.1825,7,Monitor
+EB-14110,Eugene Barchas,Consumer,Potential,Tier 4 — Monitor,0.014314673883333249,367.9442338737514,113,3071.126,6,Monitor
+Dp-13240,Dean percer,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.01414066182646808,872.2665206761759,84,7198.7609999999995,11,Monitor
+DS-13030,Darrin Sayre,Home Office,Potential,Tier 4 — Monitor,0.014117722900526923,210.0884603042214,93,1762.213,4,Monitor
+BK-11260,Berenike Kampe,Consumer,Potential,Tier 4 — Monitor,0.013569060361607845,79.23310721083445,77,659.1379999999999,6,Monitor
+MD-17350,Maribeth Dona,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.013458061339602914,450.3241532056176,117,3766.382,7,Monitor
+MG-17875,Michael Grace,Home Office,Potential,Tier 4 — Monitor,0.013136137104288705,150.20171402249375,116,1242.8329999999999,5,Monitor
+CA-11965,Carol Adams,Corporate,Potential,Tier 4 — Monitor,0.01298655558867943,458.6668776460068,96,3789.7228,6,Monitor
+SC-20230,Scot Coram,Corporate,Potential,Tier 4 — Monitor,0.012974702542864302,526.2358026442641,149,4371.9580000000005,4,Monitor
+GK-14620,Grace Kelly,Corporate,At Risk,Tier 3 — High-CLTV at risk,0.0128758833366404,782.1464789785139,112,6497.27,9,Monitor
+Dl-13600,Dorris liebe,Corporate,Potential,Tier 4 — Monitor,0.012873499280059595,88.13353078761303,119,755.602,5,Monitor
+FA-14230,Frank Atkinson,Corporate,At Risk,Tier 4 — Monitor,0.012651018817659496,358.7254571929752,97,2984.054,7,Monitor
+SG-20605,Speros Goranitis,Consumer,At Risk,Tier 4 — Monitor,0.012422822821354663,381.2525200554215,108,3124.832,6,Monitor
+KW-16435,Katrina Willman,Consumer,Potential,Tier 4 — Monitor,0.012279294638991602,528.6960978115351,96,4416.5199999999995,5,Monitor
+BB-10990,Barry Blumstein,Corporate,Potential,Tier 4 — Monitor,0.01225901645870329,87.963765960957,105,744.3399999999999,5,Monitor
+SC-20695,Steve Chapman,Corporate,At Risk,Tier 4 — Monitor,0.012098812687222786,310.5026290147269,89,2576.408,10,Monitor
+TM-21490,Tony Molinari,Consumer,Potential,Tier 4 — Monitor,0.012016156655640537,129.3300274722168,130,1094.6779999999999,3,Monitor
+BP-11050,Barry Pond,Corporate,Potential,Tier 4 — Monitor,0.011967520432625016,121.1431497312516,83,983.42,5,Monitor
+TN-21040,Tanja Norvell,Home Office,At Risk,Tier 4 — Monitor,0.011898229528086899,380.33513631499,90,3130.221,7,Monitor
+AG-10675,Anna Gayman,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.011830782975710016,418.69578440304025,97,3489.0396000000005,7,Monitor
+RD-19660,Robert Dilbeck,Home Office,Potential,Tier 4 — Monitor,0.011641220533297636,339.4973794511956,114,2786.632,5,Monitor
+BT-11530,Bradley Talbott,Home Office,Potential,Tier 4 — Monitor,0.011590032176150322,322.16371915452294,91,2684.4919999999997,5,Monitor
+JC-15385,Jenna Caffey,Consumer,Potential,Tier 4 — Monitor,0.011267815319779557,128.37926807763796,175,1058.108,1,Monitor
+SS-20410,Shahid Shariari,Consumer,At Risk,Tier 4 — Monitor,0.01110925519767878,367.53605518795456,110,3056.8070000000002,6,Monitor
+SN-20710,Steve Nguyen,Home Office,At Risk,Tier 4 — Monitor,0.010872718736719437,380.0625319271574,79,3127.9592,7,Monitor
+EB-13840,Ellis Ballard,Corporate,Potential,Tier 4 — Monitor,0.010829118800440941,525.1754746679109,90,4358.128,5,Monitor
+LR-17035,Lisa Ryan,Corporate,Potential,Tier 4 — Monitor,0.010821637437203485,224.4869216975433,132,1879.306,5,Monitor
+JM-15865,John Murray,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.010737421081701403,916.3405411005954,109,7625.076000000001,7,Monitor
+CR-12730,Craig Reiter,Consumer,Potential,Tier 4 — Monitor,0.010633645147241747,192.434360058827,78,1600.55,4,Monitor
+ML-18265,Muhammed Lee,Consumer,Potential,Tier 4 — Monitor,0.010297923190991346,19.241629491982447,100,162.232,2,Monitor
+PV-18985,Paul Van Hugh,Home Office,Potential,Tier 4 — Monitor,0.009949746100056342,345.84970530073275,89,2876.046,5,Monitor
+BE-11410,Bobby Elias,Consumer,Potential,Tier 4 — Monitor,0.009775974897328428,271.3002603838584,98,2261.438,5,Monitor
+GM-14440,Gary McGarr,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.009768442330741705,432.62686307625046,83,3582.8199999999997,7,Monitor
+GB-14530,George Bell,Corporate,Loyal,Tier 4 — Monitor,0.009757401277018844,187.6443379411059,62,1568.44,11,Monitor
+LH-16750,Larry Hughes,Consumer,Potential,Tier 4 — Monitor,0.009484179078935352,35.00858482303058,151,287.426,3,Monitor
+MB-17305,Maria Bertelson,Consumer,Loyal,Tier 4 — Monitor,0.009367704860738391,187.31484823104824,48,1548.702,10,Monitor
+SV-20815,Stuart Van,Corporate,Potential,Tier 4 — Monitor,0.009319060239313238,150.9827199980719,76,1271.0900000000001,4,Monitor
+RB-19360,Raymond Buch,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.009251918361642115,1818.841828668588,96,15117.339,6,Monitor
+SC-20845,Sung Chung,Consumer,Potential,Tier 4 — Monitor,0.00903180554932371,34.43928932356042,131,280.632,2,Monitor
+SF-20200,Sarah Foster,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.00884576577315614,413.78816990207673,59,3422.7859999999996,9,Monitor
+LW-16825,Laurel Workman,Corporate,Potential,Tier 4 — Monitor,0.00835677496668366,270.93274614125875,88,2238.061,5,Monitor
+EM-13825,Elizabeth Moffitt,Corporate,Loyal,Tier 4 — Monitor,0.008162938583599467,281.2013670504008,55,2339.598,8,Monitor
+JE-15745,Joel Eaton,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.008048376616354517,815.2801071617343,51,6760.8150000000005,13,Monitor
+MO-17950,Michael Oakman,Consumer,Potential,Tier 4 — Monitor,0.007897379018037151,18.515317664700767,180,154.288,2,Monitor
+ME-18010,Michelle Ellison,Corporate,Potential,Tier 4 — Monitor,0.007719075516989733,150.43362193485234,92,1256.944,4,Monitor
+AS-10045,Aaron Smayling,Corporate,At Risk,Tier 4 — Monitor,0.007660686052252836,366.6363956122871,88,3050.692,7,Monitor
+RS-19420,Ricardo Sperren,Corporate,Potential,Tier 4 — Monitor,0.007621739955358694,389.99689070806113,76,3221.29,5,Monitor
+CK-12205,Chloris Kastensmidt,Consumer,Loyal,Tier 4 — Monitor,0.0075466339735504396,380.67987127171534,39,3154.855,13,Monitor
+EL-13735,Ed Ludwig,Home Office,Potential,Tier 4 — Monitor,0.007300929582467435,16.00868676940951,77,124.28,2,Monitor
+MG-18145,Mike Gockenbach,Consumer,Potential,Tier 4 — Monitor,0.007276633420828772,367.3484391531471,84,3061.543,4,Monitor
+MA-17560,Matt Abelman,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.007176160626657539,513.3507693258606,64,4299.161,11,Monitor
+JB-16000,Joy Bell-,Consumer,Loyal,Tier 4 — Monitor,0.006895320415515671,78.10802227361695,43,644.1188,7,Monitor
+CR-12820,Cyra Reiten,Home Office,Potential,Tier 4 — Monitor,0.006782965625317243,168.4238133497881,85,1397.8724,3,Monitor
+IG-15085,Ivan Gibson,Consumer,Potential,Tier 4 — Monitor,0.006746927032553369,87.8281186066638,71,744.574,4,Monitor
+MG-17680,Maureen Gastineau,Home Office,Potential,Tier 4 — Monitor,0.0064378457158095065,282.4411577940187,92,2350.188,4,Monitor
+JF-15190,Jamie Frazer,Consumer,Loyal,Tier 4 — Monitor,0.006417022144286,272.0158088862974,65,2279.5860000000002,7,Monitor
+AH-10075,Adam Hart,Corporate,Loyal,Tier 4 — Monitor,0.006380314049699974,390.4126229825485,34,3250.337,10,Monitor
+CS-11845,Cari Sayre,Corporate,Potential,Tier 4 — Monitor,0.006269420723048293,151.72338431489885,91,1278.954,5,Monitor
+MC-17590,Matt Collister,Corporate,Loyal,Tier 4 — Monitor,0.006227894312995193,292.5950852677434,51,2426.067,6,Monitor
+JS-15595,Jill Stevenson,Corporate,Potential,Tier 4 — Monitor,0.00621383620383009,170.33485105336186,119,1417.654,4,Monitor
+RP-19390,Resi Pölking,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.005911336735196498,620.8284646654267,33,5153.084,12,Monitor
+MY-18295,Muhammed Yedwab,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.005871571653580941,496.4284120829397,71,4152.696,11,Monitor
+CK-12595,Clytie Kelty,Consumer,Loyal,Tier 4 — Monitor,0.005809485354077634,284.43003413387635,43,2372.75,11,Monitor
+XP-21865,Xylona Preis,Consumer,Loyal,Tier 4 — Monitor,0.005799417612945373,284.43003413387635,43,2374.658,11,Monitor
+PG-18895,Paul Gonzalez,Consumer,Loyal,Tier 4 — Monitor,0.005794879615070901,241.21872634506343,57,1987.164,9,Monitor
+EC-14050,Erin Creighton,Consumer,Loyal,Tier 4 — Monitor,0.005783763298781008,58.231676336142776,53,461.914,5,Monitor
+JK-15730,Joe Kamberova,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.005556729456258221,586.2115395627585,84,4867.2,10,Monitor
+TH-21550,Tracy Hopkins,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0055031117559501,509.5573658544048,72,4234.0960000000005,7,Monitor
+DK-13090,Dave Kipp,Consumer,Loyal,Tier 4 — Monitor,0.005501190187949221,320.0151009371549,42,2650.557,7,Monitor
+BM-11650,Brian Moss,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.005489720889873999,877.5259803829883,33,7294.185,11,Monitor
+JP-15460,Jennifer Patt,Corporate,Loyal,Tier 4 — Monitor,0.005456545197278342,201.19528718848727,37,1669.135,7,Monitor
+AJ-10780,Anthony Jacobs,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.005414531969804678,587.2163995854752,75,4867.344,7,Monitor
+DB-13120,David Bremer,Corporate,Loyal,Tier 4 — Monitor,0.005300368041093442,356.75883775069906,48,2973.094,7,Monitor
+SC-20575,Sonia Cooley,Consumer,Potential,Tier 4 — Monitor,0.005292147913176218,108.8851726638256,92,902.7280000000001,5,Monitor
+VP-21760,Victoria Pisteka,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.005241945214874588,401.163308826522,75,3360.526,7,Monitor
+ML-18040,Michelle Lonsdale,Corporate,Potential,Tier 4 — Monitor,0.0052316767088754984,88.23562428256737,79,742.082,3,Monitor
+HH-15010,Hilary Holden,Corporate,Potential,Tier 4 — Monitor,0.0051734916877065355,26.06889432906076,72,218.668,2,Monitor
+KC-16540,Kelly Collister,Consumer,Potential,Tier 4 — Monitor,0.0051029836746542745,470.36195553128783,97,3908.262,4,Monitor
+SA-20830,Sue Ann Reed,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.005091675469928989,573.2472880193937,63,4767.3415,10,Monitor
+MO-17500,Mary O'Rourke,Consumer,Potential,Tier 4 — Monitor,0.0050734721950951855,111.3874719433118,72,922.487,4,Monitor
+HG-14845,Harry Greene,Consumer,Loyal,Tier 4 — Monitor,0.005008960130401556,96.59255516420149,54,785.628,5,Monitor
+JM-16195,Justin MacKendrick,Consumer,Loyal,Tier 4 — Monitor,0.004913158518112619,340.2483194061847,57,2833.9260000000004,10,Monitor
+PG-18820,Patrick Gardner,Consumer,Loyal,Tier 4 — Monitor,0.004903129354537727,368.5601855000482,36,3086.907,13,Monitor
+GG-14650,Greg Guthrie,Corporate,Loyal,Tier 4 — Monitor,0.004806176197998996,264.6947813168491,43,2224.0,9,Monitor
+BG-11695,Brooke Gillingham,Corporate,Loyal,Tier 4 — Monitor,0.00473125784887378,224.22780147125988,36,1874.172,6,Monitor
+ML-17395,Marina Lichtenstein,Corporate,Loyal,Tier 4 — Monitor,0.004723337261471269,329.6008292117144,69,2722.843,9,Monitor
+DL-12925,Daniel Lacy,Consumer,Loyal,Tier 4 — Monitor,0.004706380464554755,390.27510389832247,57,3272.2,6,Monitor
+NF-18385,Natalie Fritzler,Consumer,At Risk,Tier 3 — High-CLTV at risk,0.004653571375727091,1001.431559964826,79,8322.826,7,Monitor
+HA-14905,Helen Abelman,Consumer,Loyal,Tier 4 — Monitor,0.004603119152893296,260.5550497082015,69,2163.3,7,Monitor
+DJ-13510,Don Jones,Corporate,Loyal,Tier 4 — Monitor,0.004565880362069153,302.4180722646768,48,2501.6879999999996,8,Monitor
+FH-14275,Frank Hawley,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.004554649657647752,512.0222889467518,37,4256.272,10,Monitor
+KH-16330,Katharine Harms,Corporate,Loyal,Tier 4 — Monitor,0.004553919195497282,399.25683930938953,40,3312.864,8,Monitor
+KF-16285,Karen Ferguson,Home Office,At Risk,Tier 3 — High-CLTV at risk,0.004543503286496765,1275.8412658440952,97,10604.266,7,Monitor
+SF-20065,Sandra Flanagan,Consumer,Loyal,Tier 4 — Monitor,0.0045275215312768876,86.015369588147,59,763.5459999999999,7,Monitor
+PS-18970,Paul Stevenson,Home Office,Loyal,Tier 4 — Monitor,0.0044926900650795465,151.3764307906698,69,1278.639,8,Monitor
+HZ-14950,Henia Zydlo,Consumer,Loyal,Tier 4 — Monitor,0.0044390578329198006,108.35831613878548,35,886.52,5,Monitor
+BO-11425,Bobby Odegard,Consumer,Potential,Tier 4 — Monitor,0.004417538466251256,16.00868676940951,75,130.83,2,Monitor
+ML-17410,Maris LaWare,Consumer,Loyal,Tier 4 — Monitor,0.004406748002212704,352.6937674041656,54,2921.5,6,Monitor
+CG-12040,Catherine Glotzbach,Home Office,Loyal,Tier 4 — Monitor,0.0041611119495533625,108.81785697284766,49,904.4680000000001,6,Monitor
+JF-15565,Jill Fjeld,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.004125399411665074,508.6605325782664,54,4198.332,8,Monitor
+AP-10720,Anne Pryor,Home Office,Loyal,Tier 4 — Monitor,0.004113567846228145,195.2105996686765,41,1638.554,8,Monitor
+CA-12265,Christina Anderson,Consumer,Loyal,Tier 4 — Monitor,0.004111999912865516,319.8528818173925,56,2648.2872,9,Monitor
+BF-11020,Barry Französisch,Corporate,Loyal,Tier 4 — Monitor,0.0040705143410257535,346.66748335859063,74,2888.506,8,Monitor
+CB-12025,Cassandra Brandow,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.004004638063089044,734.4526692255795,47,6076.139,10,Monitor
+BD-11320,Bill Donatelli,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.003957783747862867,689.371656586212,33,5718.521,12,Monitor
+GM-14695,Greg Maxwell,Corporate,Potential,Tier 4 — Monitor,0.003940461534700211,726.1754377491912,117,6049.966,3,Monitor
+AB-10060,Adam Bellavance,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.003907051015066594,932.6078602817812,54,7755.62,8,Monitor
+FG-14260,Frank Gastineau,Home Office,Loyal,Tier 4 — Monitor,0.0039041209708396535,168.304816666782,34,1383.144,7,Monitor
+MC-18100,Mick Crebagga,Consumer,Loyal,Tier 4 — Monitor,0.003891560530396153,264.8576333252984,41,2218.98,10,Monitor
+BP-11230,Benjamin Patterson,Consumer,Loyal,Tier 4 — Monitor,0.0038800358369009114,140.13900306260564,39,1181.49,5,Monitor
+FO-14305,Frank Olsen,Consumer,Loyal,Tier 4 — Monitor,0.0037948856209355283,322.01432407556933,38,2678.438,10,Monitor
+DL-13330,Denise Leinenbach,Consumer,Potential,Tier 4 — Monitor,0.003711759652747109,69.83504997748607,57,585.02,4,Monitor
+FC-14245,Frank Carlisle,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0036256362532723304,414.6120920620968,70,3418.742,7,Monitor
+JO-15145,Jack O'Briant,Corporate,Loyal,Tier 4 — Monitor,0.0036094044094043486,390.9317087733224,57,3254.949,9,Monitor
+MM-18055,Michelle Moray,Consumer,Loyal,Tier 4 — Monitor,0.0036052136157260976,330.34232077304824,61,2749.881,8,Monitor
+EJ-14155,Eva Jacobs,Consumer,Loyal,Tier 4 — Monitor,0.0035627109511457648,319.82353640226324,57,2656.691,5,Monitor
+MB-18085,Mick Brown,Consumer,Loyal,Tier 4 — Monitor,0.003530780678775229,170.63735216410117,44,1428.231,7,Monitor
+AB-10150,Aimee Bixby,Consumer,Potential,Tier 4 — Monitor,0.003508917467005154,114.6665306912835,41,966.71,5,Monitor
+EB-13750,Edward Becker,Corporate,Loyal,Tier 4 — Monitor,0.0033735401519808953,390.4126229825485,35,3236.314,10,Monitor
+KA-16525,Kelly Andreada,Consumer,Loyal,Tier 4 — Monitor,0.003371933983451499,183.37096409650408,36,1519.506,7,Monitor
+DW-13195,David Wiener,Corporate,Loyal,Tier 4 — Monitor,0.003326412639262955,129.82792224255203,69,1080.751,6,Monitor
+RS-19765,Roland Schwarz,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0033045642603388025,496.2964889669645,36,4159.7699999999995,8,Monitor
+AJ-10960,Astrea Jones,Consumer,Potential,Tier 4 — Monitor,0.0032988045845011886,78.94221537299941,74,629.2479999999999,3,Monitor
+JL-15505,Jeremy Lonsdale,Consumer,Loyal,Tier 4 — Monitor,0.003255406390893675,381.5508354222761,49,3173.874,6,Monitor
+JC-16105,Julie Creighton,Corporate,Loyal,Tier 4 — Monitor,0.0032534422540327866,101.37299332939898,57,858.576,5,Monitor
+NG-18355,Nat Gilpin,Corporate,Loyal,Tier 4 — Monitor,0.0032244475896278917,224.51051337895964,48,1869.58,5,Monitor
+BD-11620,Brian DeCherney,Consumer,Loyal,Tier 4 — Monitor,0.0031981205807536032,184.0941458665581,69,1538.11,6,Monitor
+AH-10120,Adrian Hane,Home Office,Loyal,Tier 4 — Monitor,0.0031910646910489927,209.46533145455635,60,1735.5140000000001,7,Monitor
+OT-18730,Olvera Toch,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0031356395883728326,459.1597971852282,65,3818.624,5,Monitor
+CY-12745,Craig Yedwab,Corporate,Loyal,Tier 4 — Monitor,0.003122585897895761,347.571227791084,60,2900.026,8,Monitor
+PW-19030,Pauline Webber,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0030961278961101936,417.87394793824967,46,3454.916,10,Monitor
+PJ-18835,Patrick Jones,Corporate,Loyal,Tier 4 — Monitor,0.0030313237650451217,146.68001727911184,39,1220.09,8,Monitor
+CC-12475,Cindy Chapman,Consumer,Loyal,Tier 4 — Monitor,0.003019765785412548,200.9433587960989,39,1659.438,9,Monitor
+AA-10645,Anna Andreadi,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0030110488492457606,608.755293899681,55,5086.9349999999995,6,Monitor
+VB-21745,Victoria Brennan,Corporate,Loyal,Tier 4 — Monitor,0.00298732005692374,242.66817174200733,54,2005.596,6,Monitor
+JK-15205,Jamie Kunitz,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002946950388082885,530.6035909806425,61,4427.142,5,Monitor
+ZC-21910,Zuschuss Carroll,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002917950738420427,964.2281776436664,54,8025.707,13,Monitor
+EB-13705,Ed Braxton,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0028796517579086247,438.0296801612583,48,3644.978,9,Monitor
+RD-19930,Russell D'Ascenzo,Consumer,Potential,Tier 4 — Monitor,0.0028719734003724165,113.69550887485237,42,970.9420000000001,4,Monitor
+BD-11500,Bradley Drucker,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002870652869953015,528.8917562728235,35,4411.2429999999995,6,Monitor
+BG-11740,Bruce Geld,Consumer,Loyal,Tier 4 — Monitor,0.002807080616074306,121.93412580540952,57,1006.356,6,Monitor
+DC-12850,Dan Campbell,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0027932614106428912,401.2622379383927,37,3336.168,9,Monitor
+BF-11215,Benjamin Farhat,Home Office,Potential,Tier 4 — Monitor,0.002774471701922419,192.271214681813,65,1585.162,4,Monitor
+AF-10870,Art Ferguson,Consumer,Loyal,Tier 4 — Monitor,0.0027729849034113588,248.339560448295,41,2052.908,7,Monitor
+NK-18490,Neil Knudson,Home Office,Loyal,Tier 4 — Monitor,0.002767928152821977,69.6369568537004,70,572.048,7,Monitor
+LS-17245,Lynn Smith,Consumer,Loyal,Tier 4 — Monitor,0.002740643636218266,121.98757682608978,34,1008.1360000000001,6,Monitor
+MP-17965,Michael Paige,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0027121493419109137,479.22875042211086,72,3983.6420000000003,9,Monitor
+AR-10825,Anthony Rawles,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0027074304348372784,545.0604591690634,58,4523.336,8,Monitor
+JK-15625,Jim Karlsson,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002682910021792205,451.07017873355227,61,3760.028,7,Monitor
+EP-13915,Emily Phan,Consumer,Champion,Tier 2 — Active Champion (maintain),0.002680680366150961,659.1304885944605,12,5478.0608,17,Monitor
+JH-15910,Jonathan Howell,Consumer,Loyal,Tier 4 — Monitor,0.0026790999878185695,113.79731340246552,41,959.477,7,Monitor
+NG-18430,Nathan Gelder,Consumer,Loyal,Tier 4 — Monitor,0.002647617162452904,168.8766881463135,48,1395.9379999999999,5,Monitor
+SZ-20035,Sam Zeldin,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.002628907373634861,436.8002031536616,35,3625.329,11,Monitor
+RD-19480,Rick Duston,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002611120167825499,512.991853724846,72,4272.93,8,Monitor
+KC-16675,Kimberly Carter,Corporate,Potential,Tier 4 — Monitor,0.002603518611226718,138.35942802701229,57,1146.05,4,Monitor
+KM-16375,Katherine Murray,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0025674107315270117,675.6482716687287,56,5620.186,8,Monitor
+LC-17050,Liz Carlisle,Consumer,Loyal,Tier 4 — Monitor,0.0025453916838911,248.969503678724,54,2095.064,5,Monitor
+HG-14965,Henry Goldwyn,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0025391357306375423,390.42224033899873,23,3247.642,12,Monitor
+CD-11920,Carlos Daly,Consumer,Loyal,Tier 4 — Monitor,0.0025007794935603756,243.05267785594611,40,2033.968,5,Monitor
+MH-18025,Michelle Huthwaite,Consumer,Loyal,Tier 4 — Monitor,0.0024792013686712896,358.6087842881996,49,2984.948,5,Monitor
+GT-14755,Guy Thornton,Consumer,Potential,Tier 4 — Monitor,0.0024383859548489585,27.50669669663056,34,226.436,4,Monitor
+GH-14410,Gary Hansen,Home Office,Loyal,Tier 4 — Monitor,0.002436313955441388,340.1168974656828,75,2819.4669999999996,9,Monitor
+RA-19885,Ruben Ausman,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.002422872812818734,462.2922829315992,43,3832.314,7,Monitor
+SH-19975,Sally Hughsby,Corporate,Champion,Tier 2 — Active Champion (maintain),0.002411649362092434,411.9182807720943,29,3406.8395,13,Monitor
+CS-12505,Cindy Stewart,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0023254509843396018,686.2538887759048,58,5690.054999999999,6,Monitor
+LP-17080,Liz Pelletier,Consumer,Potential,Tier 4 — Monitor,0.0023194762354987013,87.18301685682054,40,756.606,4,Monitor
+JM-15265,Janet Molinari,Corporate,Loyal,Tier 4 — Monitor,0.0023175215016160928,219.5751459669723,37,1804.146,5,Monitor
+ES-14020,Erica Smith,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002309049030007749,422.0969946228643,40,3510.4579999999996,5,Monitor
+TB-21175,Thomas Boland,Corporate,Potential,Tier 4 — Monitor,0.0022885710146161448,433.24972070735583,58,3589.296,4,Monitor
+EM-14065,Erin Mull,Consumer,Potential,Tier 4 — Monitor,0.002218475240249527,27.649202153244826,47,228.99,4,Monitor
+NP-18670,Nora Paige,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0022038260698598257,469.65064616970494,58,3908.402,5,Monitor
+TD-20995,Tamara Dahlen,Consumer,Loyal,Tier 4 — Monitor,0.002184321915527009,174.02568242635948,37,1434.5480000000002,9,Monitor
+TB-21190,Thomas Brumley,Home Office,Potential,Tier 4 — Monitor,0.0021820474862324045,98.24963228938672,49,816.1740000000001,4,Monitor
+GT-14710,Greg Tran,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0021609677664826688,1419.325283475841,36,11820.119999999999,11,Monitor
+NC-18415,Nathan Cano,Consumer,Loyal,Tier 4 — Monitor,0.002156717052093461,264.5642342680482,41,2218.9900000000002,6,Monitor
+KD-16345,Katherine Ducich,Consumer,Loyal,Tier 4 — Monitor,0.0021466352083923624,227.98562555323565,41,1888.964,6,Monitor
+RH-19495,Rick Hansen,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.002137743715546512,433.4201140366654,32,3621.3759999999997,5,Monitor
+GD-14590,Giulietta Dortch,Corporate,Recent,Tier 4 — Monitor,0.0021349536865723907,227.40452565284824,5,1888.07,4,Monitor
+SL-20155,Sara Luxemburg,Home Office,Loyal,Tier 4 — Monitor,0.002128641003963856,366.7117226911304,70,3053.012,7,Monitor
+PB-19105,Peter Bühler,Consumer,Potential,Tier 4 — Monitor,0.002117289031175898,84.43864748255143,57,688.324,4,Monitor
+NL-18310,Nancy Lomonaco,Home Office,Potential,Tier 4 — Monitor,0.002077598690439162,170.17965921462303,58,1418.0900000000001,4,Monitor
+LB-16735,Larry Blacks,Consumer,Potential,Tier 4 — Monitor,0.0020727719075603526,6.050148706424411,48,50.188,3,Monitor
+RB-19705,Roger Barcio,Home Office,Potential,Tier 4 — Monitor,0.0020702344015408,248.48426911257283,54,2067.45,4,Monitor
+JK-15370,Jay Kimmel,Consumer,Loyal,Tier 4 — Monitor,0.002062419159854655,322.1080618948104,44,2709.632,8,Monitor
+KH-16630,Ken Heidel,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0020332033667869553,470.2823049622324,58,3918.9660000000003,9,Monitor
+AS-10135,Adrian Shami,Home Office,Potential,Tier 4 — Monitor,0.0020271000968110574,7.0489189074269,41,58.82,2,Monitor
+DD-13570,Dorothy Dickinson,Consumer,Loyal,Tier 4 — Monitor,0.002022063132008923,31.996203000339907,41,269.542,6,Monitor
+SP-20920,Susan Pistek,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0020215843902142688,479.4504931537256,70,3990.689,6,Monitor
+JS-15685,Jim Sink,Corporate,Potential,Tier 4 — Monitor,0.0019967779054498357,138.54782809511093,42,1131.0639999999999,4,Monitor
+LT-17110,Liz Thompson,Consumer,Loyal,Tier 4 — Monitor,0.001995996412306433,353.1985960231489,34,2936.252,8,Monitor
+RR-19315,Ralph Ritter,Consumer,Recent,Tier 4 — Monitor,0.001980568456148475,72.0911550992059,19,615.932,2,Monitor
+SP-20620,Stefania Perrino,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0019338533183188857,653.5400611883847,47,5440.319,9,Monitor
+AB-10600,Ann Blume,Corporate,Potential,Tier 4 — Monitor,0.0019103488952471096,183.23264256708995,50,1515.862,4,Monitor
+SF-20965,Sylvia Foulston,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0018902661399898472,401.4047433950069,48,3336.535,9,Monitor
+CR-12580,Clay Rozendal,Home Office,Potential,Tier 4 — Monitor,0.001855035815334021,259.96837782280926,57,2148.852,4,Monitor
+KL-16645,Ken Lonsdale,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0018322402612060119,1740.677081901836,47,14175.229000000001,12,Monitor
+RD-19720,Roger Demir,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0018244843767186531,170.09401479466288,21,1419.737,10,Monitor
+GH-14425,Gary Hwang,Consumer,Potential,Tier 4 — Monitor,0.0018146783262224893,498.468673567788,50,4172.8460000000005,4,Monitor
+TC-21145,Theresa Coyne,Corporate,Potential,Tier 4 — Monitor,0.0018104706272425233,125.00307541598616,106,1038.26,1,Monitor
+TB-21625,Trudy Brown,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0017891659597947108,338.99001179713025,30,2797.668,9,Monitor
+VM-21685,Valerie Mitchum,Home Office,Loyal,Tier 4 — Monitor,0.0017777729347276583,295.9696195516843,54,2454.866,7,Monitor
+FM-14290,Frank Merwin,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0017672712724136144,449.6447892966907,36,3736.198,9,Monitor
+SC-20440,Shaun Chance,Corporate,Loyal,Tier 4 — Monitor,0.0017244507197777734,224.1677440346651,36,1874.998,7,Monitor
+DB-13615,Doug Bickford,Consumer,Loyal,Tier 4 — Monitor,0.0016976727053714831,241.04490487266824,33,1989.05,7,Monitor
+DK-12835,Damala Kotsonis,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0016772704014437086,390.42224033899873,21,3256.48,12,Monitor
+RA-19945,Ryan Akin,Consumer,Loyal,Tier 4 — Monitor,0.001677028766623715,202.382041620902,61,1686.9225,5,Monitor
+RB-19795,Ross Baird,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0016716352017671497,675.767157413089,32,5633.316000000001,8,Monitor
+DM-13015,Darrin Martin,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.00164398451254747,762.8555557161213,57,6345.103,7,Monitor
+SM-20950,Suzanne McNair,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0016250439061039278,669.6726446767076,25,5563.392,12,Monitor
+SC-20050,Sample Company A,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0016165287088022282,556.9152361268825,40,4624.572,9,Monitor
+DR-12940,Daniel Raglin,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0015893060618940333,1004.4012802736132,50,8350.868,8,Monitor
+DB-13270,Deborah Brumfield,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.001535143920020563,556.9886906483464,53,4655.897,8,Monitor
+TT-21070,Ted Trevino,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0015251504011697774,593.4111032037073,31,4915.602,7,Monitor
+TH-21115,Thea Hudgings,Corporate,Potential,Tier 4 — Monitor,0.0015142813016967072,355.91518940721244,58,2942.772,4,Monitor
+DG-13300,Deirdre Greer,Corporate,Loyal,Tier 4 — Monitor,0.0015010320989007817,383.0601545914429,32,3195.818,5,Monitor
+BP-11095,Bart Pistole,Corporate,Champion,Tier 2 — Active Champion (maintain),0.001493216709790587,293.1609725003831,17,2442.044,12,Monitor
+RB-19330,Randy Bradley,Consumer,Potential,Tier 4 — Monitor,0.0014530991251812829,122.13480229149832,68,1008.1959999999999,2,Monitor
+TW-21025,Tamara Willingham,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.001452928987819452,634.2955231402916,64,5278.826,7,Monitor
+MD-17860,Michael Dominguez,Corporate,Loyal,Tier 4 — Monitor,0.0014416063464264136,146.47855293485347,36,1204.91,5,Monitor
+LC-16930,Linda Cazamias,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0014115715835061498,543.5261239609838,41,4492.946,8,Monitor
+EM-14140,Eugene Moren,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0014031088452065952,552.2617349316273,48,4588.436000000001,6,Monitor
+CS-12250,Chris Selesnick,Corporate,Champion,Tier 2 — Active Champion (maintain),0.001382920685586431,330.4411392732267,26,2754.216,12,Monitor
+PR-18880,Patrick Ryan,Consumer,Loyal,Tier 4 — Monitor,0.0013725085558700745,220.73654988575183,36,1840.178,5,Monitor
+JE-15610,Jim Epp,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.001359697608227266,933.3978582181594,48,7754.976,7,Monitor
+JE-15715,Joe Elijah,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0013539876947447928,1047.6755157096015,46,8697.842999999999,10,Monitor
+DB-13660,Duane Benoit,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0013419307178962265,138.90073694571015,12,1155.202,7,Monitor
+ME-17320,Maria Etezadi,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.001339981633461187,1275.485248372862,42,10663.728000000001,10,Monitor
+AS-10090,Adam Shillingsburg,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0013394546977984693,390.8217906882953,28,3255.31,9,Monitor
+BF-11275,Beth Fritzler,Corporate,Potential,Tier 4 — Monitor,0.0013284734238214616,96.36672562801448,57,791.9899999999999,3,Monitor
+TZ-21580,Tracy Zic,Consumer,Potential,Tier 4 — Monitor,0.0012999486859237167,208.32946248348827,35,1707.286,4,Monitor
+TS-21610,Troy Staebel,Consumer,Loyal,Tier 4 — Monitor,0.001297217056337248,340.22213845784853,55,2820.424,7,Monitor
+DB-13210,Dean Braden,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0012833725465157444,281.39853047361856,9,2332.577,10,Monitor
+RB-19465,Rick Bensley,Home Office,Champion,Tier 2 — Active Champion (maintain),0.001281209942038628,572.9089417708096,9,4715.466,12,Monitor
+DV-13045,Darrin Van Huff,Corporate,Loyal,Tier 4 — Monitor,0.0012326514160768823,138.38566037995756,19,1119.483,5,Monitor
+HF-14995,Herbert Flentye,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0012141734676507036,304.1725427390573,21,2533.1639999999998,7,Monitor
+SC-20380,Shahid Collister,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0012111990220010059,720.9029360296704,30,5992.536,9,Monitor
+KH-16510,Keith Herrera,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0012060204901685962,716.0964742418329,22,5952.859,7,Monitor
+AH-10195,Alan Haines,Corporate,Potential,Tier 4 — Monitor,0.0012059655131795534,192.0019606448488,55,1587.452,4,Monitor
+RF-19840,Roy Französisch,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0012052781982839062,112.96507716607822,6,945.222,8,Monitor
+CC-12670,Craig Carreira,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0011944625738267995,271.65864338203033,29,2269.7015,7,Monitor
+DL-13315,Delfina Latchford,Consumer,Champion,Tier 2 — Active Champion (maintain),0.001184779140035206,175.93800508325748,22,1458.258,8,Monitor
+SS-20140,Saphhira Shifley,Corporate,Champion,Tier 2 — Active Champion (maintain),0.001184685908319032,159.84392593978535,15,1324.028,8,Monitor
+KH-16360,Katherine Hughes,Consumer,Loyal,Tier 4 — Monitor,0.001177432969274286,368.7230100317784,1,3100.612,6,Monitor
+DK-13375,Dennis Kane,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0011649843438753206,399.5041360189744,19,3318.486,8,Monitor
+DS-13180,David Smith,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0011594461599049588,346.31458832067364,23,2881.8128,9,Monitor
+PT-19090,Pete Takahito,Consumer,Potential,Tier 4 — Monitor,0.00115434597909692,19.176871911957463,71,160.572,4,Monitor
+JW-15220,Jane Waco,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0011491620542706694,929.5364854517724,42,7721.714,6,Monitor
+AB-10105,Adrian Barton,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.001143780363312613,1740.997464336836,41,14473.570999999998,10,Monitor
+JD-16150,Justin Deggeller,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.001141653594233519,1061.4334927338684,41,8828.0305,8,Monitor
+MV-17485,Mark Van Huff,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0011333912643852976,187.3940665726417,27,1560.05,9,Monitor
+CC-12220,Chris Cortes,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0011320761150895799,471.36126226125737,20,3913.418,12,Monitor
+FM-14215,Filia McAdams,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0011296545379443721,296.93458832434226,7,2456.638,10,Monitor
+LH-16900,Lena Hernandez,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0011242204631677602,280.80978944586946,21,2295.332,9,Monitor
+MN-17935,Michael Nguyen,Consumer,Loyal,Tier 4 — Monitor,0.0011163086205904942,296.74741719144475,34,2477.946,6,Monitor
+DK-12895,Dana Kaydos,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0011040650857615842,512.9121493119687,45,4282.176,5,Monitor
+LC-16885,Lena Creighton,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0010970388923955085,917.0167802341082,16,7663.126,12,Monitor
+AT-10435,Alyssa Tate,Home Office,Loyal,Tier 4 — Monitor,0.0010969178646753628,140.2073406164235,21,1171.814,6,Monitor
+SB-20290,Sean Braxton,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.001095917248783823,958.1008848773914,47,8057.891,7,Monitor
+LW-16990,Lindsay Williams,Corporate,Loyal,Tier 4 — Monitor,0.0010848538589783613,390.3939896426828,33,3230.308,6,Monitor
+EK-13795,Eileen Kiefer,Home Office,Potential,Tier 4 — Monitor,0.0010692923986854003,159.20105235322765,44,1303.478,4,Monitor
+VW-21775,Victoria Wilson,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0010690374557361967,737.6725245153928,28,6134.0380000000005,10,Monitor
+SH-20395,Shahid Hopkins,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0010655059729737391,262.3661319654695,23,2180.718,10,Monitor
+AW-10840,Anthony Witt,Consumer,Recent,Tier 4 — Monitor,0.001035959426908861,78.51095565229654,20,649.376,4,Monitor
+NB-18655,Nona Balk,Corporate,Champion,Tier 2 — Active Champion (maintain),0.001033491360119178,234.22676935864752,19,1972.599,9,Monitor
+RO-19780,Rose O'Brian,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.001010291015202372,458.45900062959765,35,3815.478,7,Monitor
+SC-20770,Stewart Carmichael,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0009978050315839302,544.3830304569107,41,4492.657,7,Monitor
+GA-14725,Guy Armstrong,Consumer,Champion,Tier 2 — Active Champion (maintain),0.000994032385281478,169.1409098638052,5,1398.382,11,Monitor
+DB-12910,Daniel Byrd,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0009705768712733944,261.4273134118488,21,2171.599,8,Monitor
+AG-10765,Anthony Garverick,Home Office,Potential,Tier 4 — Monitor,0.0009705433980675397,20.507872656030056,77,170.584,4,Monitor
+KN-16390,Katherine Nockton,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0009667586202701464,315.37595043275473,19,2617.272,9,Monitor
+BG-11035,Barry Gonzalez,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009600120658869779,339.0906482979465,28,2798.948,8,Monitor
+HL-15040,Hunter Lopez,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0009587430112333138,1468.9974351644576,43,12873.297999999999,6,Monitor
+BF-11005,Barry Franz,Home Office,Potential,Tier 4 — Monitor,0.000953008221454173,159.62796646542768,39,1333.88,4,Monitor
+QJ-19255,Quincy Jones,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0009421723534194032,735.0600093678806,25,6108.338,9,Monitor
+MM-17920,Michael Moore,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009418592340248185,457.0007125853472,7,3794.0800000000004,11,Monitor
+ME-17725,Max Engle,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009335790201427661,230.12904031734652,28,1908.4532,8,Monitor
+AM-10360,Alice McCarthy,Corporate,Loyal,Tier 4 — Monitor,0.0009335013846308591,97.9286200930496,28,814.012,5,Monitor
+JR-16210,Justin Ritter,Corporate,Loyal,Tier 4 — Monitor,0.0009298505406946497,264.1589301601791,33,2201.686,5,Monitor
+LC-17140,Logan Currie,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009256061834499311,315.3449294807694,13,2633.582,9,Monitor
+AB-10165,Alan Barnes,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009229696784713279,130.90020458483755,25,1113.838,8,Monitor
+PK-19075,Pete Kriz,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0009032775100738558,1043.9277490175414,9,8646.934,12,Monitor
+AA-10375,Allen Armold,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008741378815869056,128.44176933899422,19,1056.39,9,Monitor
+GW-14605,Giulietta Weimer,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008735857351473237,263.3605177619256,28,2189.019,7,Monitor
+RP-19855,Roy Phan,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0008605579929400751,261.02805821468155,28,2170.716,8,Monitor
+JM-15250,Janet Martin,Consumer,Loyal,Tier 4 — Monitor,0.0008597481796819653,380.4741026545011,37,3159.1220000000003,6,Monitor
+BS-11590,Brendan Sweed,Corporate,Loyal,Tier 4 — Monitor,0.0008581379758654852,296.596670923576,35,2454.928,6,Monitor
+TC-21295,Toby Carlisle,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008472186784091807,513.3821040617023,27,4266.812,8,Monitor
+CC-12610,Corey Catlett,Corporate,Loyal,Tier 4 — Monitor,0.0008468888615612071,306.6811749314586,34,2540.631,7,Monitor
+JL-15130,Jack Lebron,Consumer,Loyal,Tier 4 — Monitor,0.0008452683537604344,147.13695768138413,8,1214.956,6,Monitor
+WB-21850,William Brown,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008443619333894067,739.0586470831646,20,6160.102,11,Monitor
+SC-20305,Sean Christensen,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008433534090682118,478.2484939011033,29,3979.065,7,Monitor
+TP-21130,Theone Pippenger,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00082619138275493,532.5154921325275,8,4454.0560000000005,9,Monitor
+KE-16420,Katrina Edelman,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0008197599266630772,202.2085359498756,26,1686.7312,8,Monitor
+MC-17845,Michael Chen,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008159157204747365,457.1045815904924,1,3805.714,7,Monitor
+AI-10855,Arianne Irving,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0008092064959855721,526.3368554087513,13,4375.786,10,Monitor
+JS-16030,Joy Smith,Consumer,Loyal,Tier 4 — Monitor,0.0007938905523024039,302.9460265823636,28,2516.494,6,Monitor
+JL-15835,John Lee,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007796958994627215,1178.9453995771426,21,9799.923,11,Monitor
+BF-11080,Bart Folk,Consumer,Recent,Tier 4 — Monitor,0.0007787855187397283,31.994096593300263,25,272.95,3,Monitor
+SW-20275,Scott Williamson,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007742584590760181,232.71186620776737,30,1966.65,6,Monitor
+TC-21535,Tracy Collins,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0007616165178196284,88.0477863574395,4,742.5580000000001,7,Monitor
+BT-11680,Brian Thompson,Consumer,Champion,Tier 2 — Active Champion (maintain),0.000759426834979098,383.256370616172,20,3196.752,7,Monitor
+FP-14320,Frank Preis,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007474888228489552,486.6617595322517,23,4046.746,8,Monitor
+DV-13465,Dianna Vittorini,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0007453773496981116,401.27481865395663,29,3341.587,6,Monitor
+PM-19135,Peter McVee,Home Office,Potential,Tier 4 — Monitor,0.0007446544816748656,496.9910954964897,51,4115.662,4,Monitor
+DM-13345,Denise Monton,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0007418296514682032,486.6617595322517,22,4074.4719999999998,8,Monitor
+KN-16450,Kean Nguyen,Corporate,Loyal,Tier 4 — Monitor,0.0007377579827266766,261.04586570351944,52,2171.962,5,Monitor
+JW-15955,Joni Wasserman,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007371774316028382,149.60500496373464,5,1244.086,7,Monitor
+RA-19285,Ralph Arnett,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007350606412520841,315.4321891508968,5,2617.906,9,Monitor
+JG-15160,James Galang,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007350314401592809,765.4077247810386,1,6366.392,11,Monitor
+BF-11170,Ben Ferrer,Home Office,Champion,Tier 2 — Active Champion (maintain),0.00072877400716309,711.5296790710994,16,5907.972,11,Monitor
+RB-19570,Rob Beeghly,Consumer,Loyal,Tier 4 — Monitor,0.0007249786453208648,60.427519112053766,25,528.546,5,Monitor
+HA-14920,Helen Andreada,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007235974505072898,311.6548989870521,20,2584.158,8,Monitor
+TP-21415,Tom Prescott,Consumer,Potential,Tier 4 — Monitor,0.0007199702754889098,645.8012377725705,104,5329.0048,5,Monitor
+ND-18370,Natalie DeCherney,Consumer,Champion,Tier 2 — Active Champion (maintain),0.000716131071431479,521.5305637853779,27,4326.139,9,Monitor
+BH-11710,Brosina Hoffman,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007151058021110016,752.4348773020629,23,6255.351,8,Monitor
+CS-11950,Carlos Soltero,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0007012177908197666,366.58829635133,25,3036.547,11,Monitor
+SO-20335,Sean O'Donnell,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006983330895841158,311.33298358746265,29,2602.5755,6,Monitor
+RB-19435,Richard Bierner,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006968523937086998,320.9232053213652,19,2663.0860000000002,8,Monitor
+AW-10930,Arthur Wiediger,Home Office,Loyal,Tier 4 — Monitor,0.0006964689713494162,343.3701698182557,46,2852.968,7,Monitor
+RD-19810,Ross DeVincentis,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0006930017623856437,138.67387770977103,14,1137.616,8,Monitor
+AR-10510,Andrew Roberts,Consumer,Loyal,Tier 4 — Monitor,0.0006816194463376392,31.908036612021206,14,264.86400000000003,5,Monitor
+AC-10615,Ann Chong,Corporate,Recent,Tier 4 — Monitor,0.0006732585442438247,304.6452761983989,6,2537.6859999999997,5,Monitor
+EH-14005,Erica Hernandez,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0006654882041730055,145.8289981235011,2,1219.53,7,Monitor
+PO-18850,Patrick O'Brill,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006631014178061945,899.1809227460714,4,7473.8282,11,Monitor
+DO-13645,Doug O'Connell,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006629675714384658,150.74785627542948,26,1267.316,7,Monitor
+CS-12355,Christine Sundaresam,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006616568036242803,383.1511390162869,6,3202.1620000000003,11,Monitor
+DK-13225,Dean Katz,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0006515057395888492,574.1100345198191,10,4802.394,9,Monitor
+AS-10285,Alejandro Savely,Corporate,Loyal,Tier 4 — Monitor,0.0006350270540907678,384.363267062404,19,3214.236,6,Monitor
+GZ-14470,Gary Zandusky,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0006344201557484141,524.8505920355078,7,4355.150000000001,9,Monitor
+KM-16660,Khloe Miller,Consumer,Loyal,Tier 4 — Monitor,0.0006145376962887775,53.571857004455,15,453.538,5,Monitor
+EG-13900,Emily Grady,Consumer,Loyal,Tier 4 — Monitor,0.0006048636250664244,220.65367065640916,22,1832.02,5,Monitor
+MP-18175,Mike Pelletier,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0006042386006281233,608.1982781754939,16,5087.92,9,Monitor
+RS-19870,Roy Skaria,Home Office,Recent,Tier 4 — Monitor,0.0005977552776400745,2.366624084208204,19,22.328,2,Monitor
+BN-11515,Bradley Nguyen,Consumer,Loyal,Tier 4 — Monitor,0.0005868231938777677,175.63040031871415,9,1459.344,5,Monitor
+LW-17215,Luke Weiss,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0005854099251156464,652.1602411988574,21,5420.514,7,Monitor
+VF-21715,Vicky Freymann,Home Office,Loyal,Tier 4 — Monitor,0.0005843214553225719,101.41598872553855,13,847.944,5,Monitor
+JB-15400,Jennifer Braxton,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0005747615902129352,219.976398327003,7,1791.605,10,Monitor
+JM-15580,Jill Matthias,Consumer,Loyal,Tier 4 — Monitor,0.0005641483041309879,36.27468487571307,0,303.948,5,Monitor
+CM-12160,Charles McCrossin,Consumer,Loyal,Tier 4 — Monitor,0.0005635860253131622,304.3149518942909,26,2533.314,6,Monitor
+KM-16225,Kalyca Meade,Corporate,Loyal,Tier 4 — Monitor,0.0005604943514902524,272.1908131345389,14,2260.958,6,Monitor
+AC-10450,Amy Cox,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0005599794246941636,665.0112850353088,11,5527.846,7,Monitor
+DC-13285,Debra Catini,Consumer,Loyal,Tier 4 — Monitor,0.0005583002571514443,140.3957528031585,23,1174.618,5,Monitor
+MV-18190,Mike Vittorini,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0005582129418089478,208.7974433626854,19,1734.574,7,Monitor
+MS-17980,Michael Stewart,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0005484072160375011,101.33306124329876,26,855.116,6,Monitor
+CW-11905,Carl Weiss,Home Office,Loyal,Tier 4 — Monitor,0.0005449718252527872,138.91750309698222,22,1136.592,6,Monitor
+CC-12430,Chuck Clark,Home Office,Champion,Tier 2 — Active Champion (maintain),0.000540548706189941,345.5537645778172,0,2870.05,10,Monitor
+HE-14800,Harold Engle,Corporate,Recent,Tier 4 — Monitor,0.0005390051120523241,107.3748577207962,12,883.5319999999999,4,Monitor
+SE-20110,Sanjit Engle,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0005337806722396586,1468.8788365399253,9,12209.438000000002,11,Monitor
+TS-21370,Todd Sumrall,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0005329948619316001,1431.3061645094529,36,11891.751,6,Monitor
+JF-15415,Jennifer Ferguson,Consumer,Loyal,Tier 4 — Monitor,0.0005234417729453805,284.380702024596,2,2371.448,6,Monitor
+ES-14080,Erin Smith,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0005187512581969341,557.4550960868936,28,4657.924,9,Monitor
+PN-18775,Parhena Norris,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0005125998074277327,175.6806712067691,30,1467.152,8,Monitor
+KM-16720,Kunst Miller,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0005053141953071339,589.6025579892754,28,4909.472,8,Monitor
+AD-10180,Alan Dominguez,Home Office,Champion,Tier 2 — Active Champion (maintain),0.00048712544477991525,734.6471308539967,29,6106.88,8,Monitor
+AT-10735,Annie Thurman,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00048539432670354307,462.96356496178566,13,3831.864,10,Monitor
+ML-17755,Max Ludwig,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0004844540604644467,248.19705499168077,29,2071.9139999999998,7,Monitor
+CS-12400,Christopher Schild,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0004820725560206841,438.2135690029514,2,3651.8585000000003,9,Monitor
+KB-16240,Karen Bern,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0004799499512065879,380.48083793288765,4,3152.6150000000002,7,Monitor
+BP-11290,Beth Paige,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0004783931635809036,296.3692289487397,12,2475.157,7,Monitor
+MF-18250,Monica Federle,Corporate,Loyal,Tier 4 — Monitor,0.00046257143765762596,210.2019542113412,7,1758.3,5,Monitor
+BS-11755,Bruce Stewart,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0004598443407166908,308.70629741683297,1,2562.382,7,Monitor
+JM-15655,Jim Mitchum,Corporate,Loyal,Tier 4 — Monitor,0.00045672474087215186,101.79989773479102,8,864.947,5,Monitor
+SV-20935,Susan Vittorini,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0004474743288127684,230.0196983730872,2,1903.491,8,Monitor
+JP-15520,Jeremy Pistek,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0004457439459991021,438.043381016228,8,3635.594,7,Monitor
+AH-10030,Aaron Hawkins,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0004453505472215252,210.1489096081885,12,1744.7,7,Monitor
+CM-12385,Christopher Martinez,Consumer,Potential,Tier 4 — Monitor,0.00044376403662637986,1076.3014251689945,37,8954.019999999999,4,Monitor
+AH-10210,Alan Hwang,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00044248692652059047,574.245136865268,6,4805.344,9,Monitor
+SU-20665,Stephanie Ulpright,Home Office,Champion,Tier 2 — Active Champion (maintain),0.00043955732241477026,311.5737988909413,20,2595.364,7,Monitor
+DK-12985,Darren Koutras,Consumer,Loyal,Tier 4 — Monitor,0.00043621162915784305,201.6844754234431,7,1687.04,5,Monitor
+CM-12190,Charlotte Melton,Consumer,Loyal,Tier 4 — Monitor,0.00043584714442516454,178.1357471010857,8,1475.144,6,Monitor
+TS-21505,Tony Sayre,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00043445769515733086,271.9817430184055,11,2243.274,6,Monitor
+CA-12310,Christine Abelman,Corporate,Recent,Tier 4 — Monitor,0.0004340884622416355,170.35026206559905,13,1421.954,4,Monitor
+SC-20800,Stuart Calhoun,Consumer,Recent,Tier 4 — Monitor,0.00042990932742939606,34.15966270686992,30,279.25600000000003,4,Monitor
+BP-11185,Ben Peterman,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0004259208088873726,448.60400265996674,1,3675.861,9,Monitor
+LO-17170,Lori Olson,Corporate,Loyal,Tier 4 — Monitor,0.0004235724681071712,78.53690844421295,2,644.35,5,Monitor
+AY-10555,Andy Yotov,Corporate,Recent,Tier 4 — Monitor,0.00042145583261807675,59.92325229902366,14,497.014,4,Monitor
+CM-12115,Chad McGuire,Consumer,Recent,Tier 4 — Monitor,0.00041632654655685203,201.34831718939728,8,1661.6100000000001,4,Monitor
+FH-14365,Fred Hopkins,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0004134731868516752,840.252608829195,5,6987.196,8,Monitor
+MJ-17740,Max Jones,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0004103960382964015,763.0036974102601,22,6320.746,7,Monitor
+DP-13105,Dave Poirier,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00040780101076916996,264.49171462544587,6,2215.002,8,Monitor
+MH-18115,Mick Hernandez,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0004035434007691643,660.0106120334023,5,5503.093,9,Monitor
+SJ-20215,Sarah Jordon,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00040232337464018476,160.26982178255523,29,1341.036,6,Monitor
+AR-10540,Andy Reiter,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.000401925363946671,792.8124002724904,6,6608.448,6,Monitor
+PL-18925,Paul Lucas,Home Office,Loyal,Tier 4 — Monitor,0.00039910121578218196,29.097228494298037,15,239.481,5,Monitor
+PO-18865,Patrick O'Donnell,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00039864152563105727,301.4093221660676,0,2493.214,7,Monitor
+PB-18805,Patrick Bzostek,Home Office,Recent,Tier 4 — Monitor,0.000397508184608362,87.8018279442332,25,740.356,3,Monitor
+DR-12880,Dan Reichenbach,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00039637921618113406,785.4421307512904,3,6528.034000000001,9,Monitor
+NP-18325,Naresj Patel,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0003944923661799159,665.4912179438275,25,5529.62,6,Monitor
+JH-15985,Joseph Holt,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.00038692872982358967,957.0679455328134,29,7954.9980000000005,6,Monitor
+GM-14455,Gary Mitchum,Home Office,Loyal,Tier 4 — Monitor,0.0003865221927093102,368.6740806176824,16,3078.624,6,Monitor
+JH-15430,Jennifer Halladay,Consumer,Recent,Tier 4 — Monitor,0.00037977895724573905,37.02333416187877,5,309.281,4,Monitor
+KH-16690,Kristen Hastings,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00037850456248236976,719.9358010272211,2,5990.799,7,Monitor
+MY-17380,Maribeth Yedwab,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0003735076063836744,271.65864338203033,29,2254.285,7,Monitor
+VP-21730,Victor Preis,Home Office,Recent,Tier 4 — Monitor,0.0003728245927936854,120.9224015968998,30,993.9019999999999,3,Monitor
+LR-16915,Lena Radford,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0003714795145288723,621.5459223345996,26,5142.892,6,Monitor
+LP-17095,Liz Preis,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0003694636136371487,438.2464336663256,9,3653.399,7,Monitor
+MG-17650,Matthew Grinstein,Home Office,Champion,Tier 2 — Active Champion (maintain),0.00036548318255917497,457.1680716086626,29,3785.276,7,Monitor
+SK-19990,Sally Knutson,Consumer,Recent,Tier 4 — Monitor,0.00036283343168362305,108.02983339646036,8,883.409,3,Monitor
+AG-10330,Alex Grayson,Consumer,Loyal,Tier 4 — Monitor,0.00036048894417432646,79.479153435112,8,660.972,5,Monitor
+LC-16870,Lena Cacioppo,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00035919937583325936,310.1104468112961,27,2580.7039999999997,8,Monitor
+CC-12550,Clay Cheatham,Consumer,Recent,Tier 4 — Monitor,0.0003540221524161157,13.381864520722376,27,113.832,3,Monitor
+MZ-17335,Maria Zettner,Home Office,Recent,Tier 4 — Monitor,0.00034904139487190733,70.6071590690132,30,593.606,4,Monitor
+JB-16045,Julia Barnett,Home Office,Loyal,Tier 4 — Monitor,0.0003459861136528015,303.5122867792049,7,2518.115,5,Monitor
+BD-11635,Brian Derr,Consumer,Recent,Tier 4 — Monitor,0.0003453744768979772,71.21852749255403,9,582.646,3,Monitor
+BB-11545,Brenda Bowman,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0003428239658027382,814.9010678934729,28,6765.728,9,Monitor
+CS-12460,Chuck Sachs,Consumer,Recent,Tier 4 — Monitor,0.00033752952551602543,66.17929423631846,27,550.644,2,Monitor
+LT-16765,Larry Tron,Consumer,Recent,Tier 4 — Monitor,0.00033492550896010336,41.04103778380457,26,329.876,3,Monitor
+MC-17575,Matt Collins,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0003312252106738357,159.04500858849656,27,1303.893,8,Monitor
+LE-16810,Laurel Elliston,Consumer,Loyal,Tier 4 — Monitor,0.000327038547798547,176.39114872612956,21,1469.45,6,Monitor
+HR-14770,Hallie Redmond,Home Office,Loyal,Tier 4 — Monitor,0.00032338303136713876,159.4281486127969,13,1299.288,5,Monitor
+MK-17905,Michael Kennedy,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00032321628712247275,280.67715184813454,28,2302.368,8,Monitor
+LS-16975,Lindsay Shagiari,Home Office,Champion,Tier 2 — Active Champion (maintain),0.00032171452069777257,359.12544497011737,20,2988.674,9,Monitor
+JL-15175,James Lanier,Home Office,Loyal,Tier 4 — Monitor,0.00031877479364622477,188.21491528448055,6,1571.523,5,Monitor
+AS-10225,Alan Schoenberger,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.0003145805521423609,512.1953552910601,22,4260.784,5,Monitor
+DB-13060,Dave Brooks,Consumer,Champion,Tier 2 — Active Champion (maintain),0.000300456565281991,546.6705238143388,16,4531.646,7,Monitor
+CB-12415,Christy Brittain,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00030002769559919117,231.8991110627993,26,1949.2,8,Monitor
+HP-14815,Harold Pawlan,Home Office,Champion,Tier 2 — Active Champion (maintain),0.000297548034156386,241.0935421612251,30,1990.314,7,Monitor
+TA-21385,Tom Ashbrook,Home Office,Potential,Tier 4 — Monitor,0.00029728265848441907,1788.536593750781,69,14595.62,4,Monitor
+BN-11470,Brad Norvell,Corporate,Recent,Tier 4 — Monitor,0.0002957842345954744,31.671040138006276,24,265.296,4,Monitor
+GB-14575,Giulietta Baptist,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.00029472561162848714,570.0263943371203,13,4716.288,5,Monitor
+NC-18535,Nick Crebassa,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00029297221001495287,992.4104974340152,6,8241.739,7,Monitor
+YS-21880,Yana Sorensen,Corporate,Champion,Tier 2 — Active Champion (maintain),0.0002883421747573421,811.5113218863839,9,6720.4439999999995,8,Monitor
+HG-15025,Hunter Glantz,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0002879828985397877,447.03913322375297,6,3690.284,7,Monitor
+MW-18220,Mitch Webber,Consumer,Champion,Tier 2 — Active Champion (maintain),0.0002874005868272459,644.7952159915329,17,5341.900000000001,7,Monitor
+AH-10585,Angele Hood,Consumer,Recent,Tier 4 — Monitor,0.00028622354114827674,87.82917811519671,21,738.504,4,Monitor
+CM-12655,Corinna Mitchell,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.0002769208268781829,764.1278367486332,27,6339.5576,6,Monitor
+TT-21460,Tonja Turnell,Home Office,Champion,Tier 2 — Active Champion (maintain),0.0002731093555091372,644.8918752524771,12,5364.808,7,Monitor
+PC-18745,Pamela Coakley,Corporate,Recent,Tier 4 — Monitor,0.00026248431707313316,220.44847586941967,2,1832.064,4,Monitor
+KB-16600,Ken Brennan,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00025718302013660177,119.92042581017206,1,983.922,7,Monitor
+KL-16555,Kelly Lampkin,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00025427933276189334,609.0389758759485,16,5016.488,8,Monitor
+JE-16165,Justin Ellison,Corporate,Recent,Tier 4 — Monitor,0.0002523635748385725,322.6507133902085,20,2697.248,3,Monitor
+NS-18505,Neola Schneider,Consumer,Recent,Tier 4 — Monitor,0.0002464002199188133,310.0773725338303,6,2575.863,4,Monitor
+CV-12805,Cynthia Voltz,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00024120658191159123,284.295236039456,5,2370.3136,9,Monitor
+CD-11980,Carol Darley,Consumer,Potential,Tier 4 — Monitor,0.00024098269202221952,78.59399174949104,54,639.766,3,Monitor
+CC-12370,Christopher Conant,Consumer,Loyal,Tier 3 — High-CLTV at risk,0.0002389782582088857,1459.3081807039364,43,12129.072000000002,5,Monitor
+JG-15310,Jason Gross,Corporate,Loyal,Tier 4 — Monitor,0.0002292705884899832,271.5614625352542,2,2240.58,6,Monitor
+HM-14860,Harry Marie,Corporate,Champion,Tier 2 — Active Champion (maintain),0.00020888522447177598,991.9876196088144,2,8236.7648,10,Monitor
+DJ-13630,Doug Jacobs,Consumer,Recent,Tier 4 — Monitor,0.00020885065500443118,403.31732693706135,12,3356.398,3,Monitor
+DK-13150,David Kendrick,Corporate,Recent,Tier 4 — Monitor,0.00020693284143156015,96.6169931119025,10,797.832,2,Monitor
+GH-14665,Greg Hansen,Consumer,Recent,Tier 4 — Monitor,0.000187705715122612,17.62119502243136,2,146.94080000000002,2,Monitor
+RA-19915,Russell Applegate,Consumer,Champion,Tier 2 — Active Champion (maintain),0.00018492069052235518,573.5314774358646,12,4793.543,9,Monitor
+BS-11380,Bill Stewart,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.00018259650756350702,467.9063291562158,28,3887.834,5,Monitor
+EB-13975,Erica Bern,Corporate,Recent,Tier 4 — Monitor,0.00018108835745743687,195.91630727125377,0,1643.255,4,Monitor
+JR-15700,Jocasta Rupert,Consumer,Potential,Tier 4 — Monitor,0.00018004197782697372,102.54204293374444,68,863.88,1,Monitor
+RM-19675,Robert Marley,Home Office,Loyal,Tier 3 — High-CLTV at risk,0.00017825353676903226,721.7605049032051,6,5979.0960000000005,5,Monitor
+MW-18235,Mitch Willingham,Corporate,Potential,Tier 4 — Monitor,0.00017273579649111124,632.7379179678078,44,5253.876,2,Monitor
+SG-20080,Sandra Glassco,Consumer,Recent,Tier 4 — Monitor,0.00016947737299220276,416.071335168265,8,3406.5809999999997,3,Monitor
+PH-18790,Patricia Hirasaki,Home Office,Potential,Tier 4 — Monitor,0.00015904083899412745,88.15278893211389,70,729.648,1,Monitor
+YC-21895,Yoseph Carroll,Corporate,Loyal,Tier 3 — High-CLTV at risk,0.00013961192422055904,657.8226231089219,4,5454.35,5,Monitor
+GT-14635,Grant Thornton,Corporate,Potential,Tier 4 — Monitor,0.00013337688870249415,1125.9387130684022,56,9351.212,3,Monitor
+LF-17185,Luke Foster,Consumer,Champion,Tier 2 — Active Champion (maintain),0.000126380167570692,471.6351765338188,22,3930.5089999999996,7,Monitor
+JK-16090,Juliana Krohn,Consumer,Recent,Tier 4 — Monitor,0.00012488805206743538,449.84412339516,28,3747.668,3,Monitor
+SM-20320,Sean Miller,Home Office,Potential,Tier 4 — Monitor,0.00011128170034741505,3012.255833902748,79,25043.05,5,Monitor
+SR-20425,Sharelle Roach,Home Office,Loyal,Tier 4 — Monitor,6.170111003200285e-05,390.4453679359389,8,3233.481,5,Monitor
+CD-12280,Christina DeMoss,Consumer,Potential,Tier 4 — Monitor,2.1217916345957705e-05,146.07117667738788,42,1205.584,2,Monitor

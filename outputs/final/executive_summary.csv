@@ -1,0 +1,14 @@
+Metric,Value
+Total Revenue ($),"$2,297,201"
+Total Profit ($),"$286,397"
+Overall Margin %,12.5%
+Loss-order rate,18.7%
+Total profit destroyed ($),"$156,131"
+Conservative recovery estimate,"$119,036.92"
+Unique customers,793
+Dormant Champions (urgent),0
+Sub-cats needing discount cut,10
+Forecast trust (best region),Low (31.9% MAPE)
+Forecast trust (worst region),Low (148.9% MAPE)
+Models built,"4 (profit regression, loss classifier, churn, forecasting)"
+Total charts produced,26 charts

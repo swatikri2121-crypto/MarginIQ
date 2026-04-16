@@ -1,0 +1,4 @@
+category_a,category_b,p_a,p_b,p_ab,lift,support_pct
+Furniture,Technology,0.3522,0.3082,0.0962,0.886,9.62
+Office Supplies,Technology,0.7471,0.3082,0.1825,0.792,18.25
+Furniture,Office Supplies,0.3522,0.7471,0.1935,0.735,19.35
